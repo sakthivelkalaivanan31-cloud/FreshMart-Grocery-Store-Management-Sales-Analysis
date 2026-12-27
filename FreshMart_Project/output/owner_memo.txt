@@ -1,0 +1,44 @@
+
+FRESHMART GROCERY STORE - OWNER MEMO
+====================================
+
+REVENUE SUMMARY
+---------------
+Trusted revenue (Pandas): Rs. 269,055.00
+Number of bills: 350
+Owner's sheet total: Rs. 286,345.00
+
+DECISION 1: ORDER TODAY
+-----------------------
+No products are currently below their reorder level.
+
+DECISION 2: STAFF THE WEEKEND
+-----------------------------
+Weekend bill share: 13.43%
+Three busiest months: April, March, May
+
+DECISION 3: GROW MEMBERS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+------------------------
+Average bills per member: 4.24
+Average bills per non-member: 4.29
+
+DATA CLEANING
+-------------
+Duplicate sales removed: 1
+Revenue removed by cleaning: Rs. 17,290.00
+
+TOP PERFORMERS
+--------------
+Top product: Tomato 1kg (Rs. 19,200)
+Most profitable category: Vegetables
+Digital payment share: 66.57%
+
+CUSTOMER FEEDBACK
+-----------------
+Average rating: 3.77 / 5
+Reviews rated 1-2: 15.0%
+
+MODEL LIMITATIONS
+-----------------
+The bill estimator (MAE: Rs. 231.54) and cash/digital
+guess (accuracy: 72.73%) are hints, not facts.

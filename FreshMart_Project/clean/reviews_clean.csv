@@ -1,0 +1,41 @@
+review_id,customer_id,rating,review_text
+R001,C001,5,Fresh vegetables and fruits were very good
+R002,C002,4,Good quality products and reasonable prices
+R003,C003,3,Average shopping experience
+R004,C004,5,Excellent product quality and service
+R005,C005,2,Some products were not fresh
+R006,C006,4,Good variety of grocery items
+R007,C007,5,Fresh products and quick billing
+R008,C008,3,Product availability can be improved
+R009,C009,4,Affordable prices and good quality
+R010,C010,1,Long waiting time at billing counter
+R011,C011,5,Very satisfied with the shopping experience
+R012,C012,4,Staff were helpful and friendly
+R013,C013,3,Some items were out of stock
+R014,C014,5,Excellent freshness and packaging
+R015,C015,2,Prices were higher than expected
+R016,C016,4,Good quality and convenient location
+R017,C017,5,Wide range of products available
+R018,C018,3,Average quality and service
+R019,C019,4,Fresh fruits and vegetables
+R020,C020,5,Quick service and excellent products
+R021,C021,4,Good shopping experience
+R022,C022,5,Excellent customer service
+R023,C023,2,Some products were damaged
+R024,C024,3,More product varieties are needed
+R025,C025,4,Reasonable prices and good quality
+R026,C026,5,Very fresh grocery products
+R027,C027,3,Billing process was slightly slow
+R028,C028,4,Good product selection
+R029,C029,5,Helpful staff and clean store
+R030,C030,1,Unhappy with product freshness
+R031,C031,4,Good value for money
+R032,C032,5,Excellent overall experience
+R033,C033,3,Average product availability
+R034,C034,4,Fresh products and neat packaging
+R035,C035,2,Some items were missing
+R036,C036,5,Very good quality and service
+R037,C037,4,Convenient shopping experience
+R038,C038,3,Could improve billing speed
+R039,C039,5,Happy with the product quality
+R040,C040,4,Good variety and reasonable prices

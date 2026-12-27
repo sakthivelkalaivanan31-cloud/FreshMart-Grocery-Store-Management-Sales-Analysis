@@ -1,0 +1,31 @@
+product_id,product_name,category,cost_price,selling_price,stock_qty,reorder_level,supplier
+P001,Rice 5kg,Groceries,250,300,45,20,FreshSupplies
+P002,Wheat Flour 1kg,Groceries,35,45,60,25,DailyNeeds
+P003,Sugar 1kg,Groceries,38,48,50,20,FreshSupplies
+P004,Toor Dal 1kg,Groceries,110,135,35,15,DailyNeeds
+P005,Cooking Oil 1L,Groceries,120,150,40,15,HealthyFoods
+P006,Milk 1L,Dairy,48,55,30,12,DailyDairy
+P007,Curd 500g,Dairy,25,32,28,10,DailyDairy
+P008,Butter 100g,Dairy,45,55,20,8,DailyDairy
+P009,Bread 400g,Bakery,30,40,25,10,BakeHouse
+P010,Bun Pack,Bakery,22,30,32,12,BakeHouse
+P011,Chocolate Cake,Bakery,180,220,10,5,BakeHouse
+P012,Apple 1kg,Fruits,140,180,25,10,GreenFarm
+P013,Banana 1 Dozen,Fruits,40,55,35,15,GreenFarm
+P014,Orange 1kg,Fruits,70,90,18,8,GreenFarm
+P015,Potato 1kg,Vegetables,25,35,50,20,GreenFarm
+P016,Tomato 1kg,Vegetables,30,42,40,15,GreenFarm
+P017,Onion 1kg,Vegetables,28,40,45,20,GreenFarm
+P018,Carrot 1kg,Vegetables,35,50,22,10,GreenFarm
+P019,Potato Chips,Snacks,18,25,55,20,SnackWorld
+P020,Biscuits Pack,Snacks,20,30,48,20,SnackWorld
+P021,Instant Noodles,Snacks,12,18,65,25,SnackWorld
+P022,Orange Juice 1L,Beverages,65,85,24,10,FreshDrinks
+P023,Apple Juice 1L,Beverages,70,95,20,10,FreshDrinks
+P024,Soft Drink 750ml,Beverages,35,50,40,15,FreshDrinks
+P025,Toothpaste,Personal Care,45,60,30,12,CarePlus
+P026,Bath Soap,Personal Care,28,38,42,15,CarePlus
+P027,Shampoo 200ml,Personal Care,90,120,18,8,CarePlus
+P028,Detergent 1kg,Household,75,95,25,10,HomeNeeds
+P029,Dishwash Liquid,Household,55,75,32,12,HomeNeeds
+P030,Floor Cleaner 1L,Household,80,105,20,8,HomeNeeds

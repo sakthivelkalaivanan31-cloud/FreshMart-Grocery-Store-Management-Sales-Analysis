@@ -1,0 +1,700 @@
+sale_id,bill_id,sale_date,customer_id,product_id,quantity,unit_price,total_amount,payment_mode,product_name,category,cost_price,supplier,age,is_member,profit,month,weekday
+S001,B001,2025-01-04,C007,P005,2,75,150,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,45,No,-90.0,January,Saturday
+S002,B001,2025-01-07,C014,P010,3,150,450,Cash,Bun Pack,Bakery,22.0,BakeHouse,34,Yes,384.0,January,Tuesday
+S003,B002,2025-01-10,C021,P015,4,280,1120,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,35,No,1020.0,January,Friday
+S004,B002,2025-01-13,C028,P020,5,80,400,Card,Biscuits Pack,Snacks,20.0,SnackWorld,44,Yes,300.0,January,Monday
+S005,B003,2025-01-16,C035,P025,1,160,160,Cash,Toothpaste,Personal Care,45.0,CarePlus,54,No,115.0,January,Thursday
+S006,B003,2025-01-19,C042,P030,2,260,520,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,57,Yes,360.0,January,Sunday
+S007,B004,2025-01-22,C049,P002,3,40,120,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,53,No,15.0,January,Wednesday
+S008,B004,2025-01-25,C056,P007,4,110,440,Cash,Curd 500g,Dairy,25.0,DailyDairy,24,No,340.0,January,Saturday
+S009,B005,2025-01-28,C063,P012,5,200,1000,UPI,Apple 1kg,Fruits,140.0,GreenFarm,22,Yes,300.0,January,Tuesday
+S010,B005,2025-01-31,C070,P017,1,35,35,Card,Onion 1kg,Vegetables,28.0,GreenFarm,23,No,7.0,January,Friday
+S011,B006,2025-02-03,C077,P022,2,105,210,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,37,Yes,80.0,February,Monday
+S012,B006,2025-02-06,C084,P027,3,190,570,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,34,No,300.0,February,Thursday
+S013,B007,2025-02-09,C091,P032,4,85,340,Card,,,,,43,No,,February,Sunday
+S014,B007,2025-02-12,C098,P004,5,60,300,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,26,Yes,-250.0,February,Wednesday
+S015,B008,2025-02-15,C105,P009,1,135,135,UPI,Bread 400g,Bakery,30.0,BakeHouse,28,No,105.0,February,Saturday
+S016,B008,2025-02-18,C112,P014,2,250,500,Card,Orange 1kg,Fruits,70.0,GreenFarm,29,Yes,360.0,February,Tuesday
+S017,B009,2025-02-21,C119,P019,3,65,195,Cash,Potato Chips,Snacks,18.0,SnackWorld,30,No,141.0,February,Friday
+S018,B009,2025-02-24,C126,P024,4,145,580,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,39,Yes,440.0,February,Monday
+S019,B010,2025-02-27,C133,P029,5,230,1150,Card,Dishwash Liquid,Household,55.0,HomeNeeds,34,No,875.0,February,Thursday
+S020,B010,2025-03-02,C140,P001,1,25,25,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,35,Yes,-225.0,March,Sunday
+S021,B011,2025-03-05,C147,P006,2,90,180,UPI,Milk 1L,Dairy,48.0,DailyDairy,36,No,84.0,March,Wednesday
+S022,B011,2025-03-08,C154,P011,3,180,540,Card,Chocolate Cake,Bakery,180.0,BakeHouse,34,Yes,0.0,March,Saturday
+S023,B012,2025-03-11,C161,P016,4,300,1200,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,28,No,1080.0,March,Tuesday
+S024,B012,2025-03-14,C004,P021,5,95,475,UPI,Instant Noodles,Snacks,12.0,SnackWorld,33,No,415.0,March,Friday
+S025,B013,2025-03-17,C011,P026,1,175,175,Card,Bath Soap,Personal Care,28.0,CarePlus,38,No,147.0,March,Monday
+S026,B013,2025-03-20,C018,P031,2,70,140,Cash,,,,,39,Yes,,March,Thursday
+S027,B014,2025-03-23,C025,P003,3,55,165,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,55,No,51.0,March,Sunday
+S028,B014,2025-03-26,C032,P008,4,120,480,Card,Butter 100g,Dairy,45.0,DailyDairy,46,Yes,300.0,March,Wednesday
+S029,B015,2025-03-29,C039,P013,5,220,1100,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,34,No,900.0,March,Saturday
+S030,B015,2025-04-01,C046,P018,1,45,45,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,48,Yes,10.0,April,Tuesday
+S031,B016,2025-04-04,C053,P023,2,125,250,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,26,Yes,110.0,April,Friday
+S032,B016,2025-04-07,C060,P028,3,210,630,Cash,Detergent 1kg,Household,75.0,HomeNeeds,31,No,405.0,April,Monday
+S033,B017,2025-04-10,C067,P033,4,115,460,UPI,,,,,42,Yes,,April,Thursday
+S034,B017,2025-04-13,C074,P005,5,75,375,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,26,No,-225.0,April,Sunday
+S035,B018,2025-04-16,C081,P010,1,150,150,Cash,Bun Pack,Bakery,22.0,BakeHouse,25,Yes,128.0,April,Wednesday
+S036,B018,2025-04-19,C088,P015,2,280,560,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,36,Yes,510.0,April,Saturday
+S037,B019,2025-04-22,C095,P020,3,80,240,Card,Biscuits Pack,Snacks,20.0,SnackWorld,24,No,180.0,April,Tuesday
+S038,B019,2025-04-25,C102,P025,4,160,640,Cash,Toothpaste,Personal Care,45.0,CarePlus,37,Yes,460.0,April,Friday
+S039,B020,2025-04-28,C109,P030,5,260,1300,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,40,No,900.0,April,Monday
+S040,B020,2025-05-01,C116,P002,1,40,40,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,41,Yes,5.0,May,Thursday
+S041,B021,2025-05-04,C123,P007,2,110,220,Cash,Curd 500g,Dairy,25.0,DailyDairy,37,No,170.0,May,Sunday
+S042,B021,2025-05-07,C130,P012,3,200,600,UPI,Apple 1kg,Fruits,140.0,GreenFarm,25,Yes,180.0,May,Wednesday
+S043,B022,2025-05-10,C137,P017,4,35,140,Card,Onion 1kg,Vegetables,28.0,GreenFarm,32,No,28.0,May,Saturday
+S044,B022,2025-05-13,C144,P022,5,105,525,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,33,Yes,200.0,May,Tuesday
+S045,B023,2025-05-16,C151,P027,1,190,190,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,25,No,100.0,May,Friday
+S046,B023,2025-05-19,C158,P032,2,85,170,Card,,,,,26,Yes,,May,Monday
+S047,B024,2025-05-22,C001,P004,3,60,180,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,25,Yes,-150.0,May,Thursday
+S048,B024,2025-05-25,C008,P009,4,135,540,UPI,Bread 400g,Bakery,30.0,BakeHouse,27,Yes,420.0,May,Sunday
+S049,B025,2025-05-28,C015,P014,5,250,1250,Card,Orange 1kg,Fruits,70.0,GreenFarm,56,No,900.0,May,Wednesday
+S050,B025,2025-05-31,C022,P019,1,65,65,Cash,Potato Chips,Snacks,18.0,SnackWorld,48,Yes,47.0,May,Saturday
+S051,B026,2025-06-03,C029,P024,2,145,290,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,37,No,220.0,June,Tuesday
+S052,B026,2025-06-06,C036,P029,3,230,690,Card,Dishwash Liquid,Household,55.0,HomeNeeds,39,Yes,525.0,June,Friday
+S053,B027,2025-06-09,C043,P001,4,25,100,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,25,No,-900.0,June,Monday
+S054,B027,2025-06-12,C050,P006,5,90,450,UPI,Milk 1L,Dairy,48.0,DailyDairy,32,Yes,210.0,June,Thursday
+S055,B028,2025-06-15,C057,P011,1,180,180,Card,Chocolate Cake,Bakery,180.0,BakeHouse,37,Yes,0.0,June,Sunday
+S056,B028,2025-06-18,C064,P016,2,300,600,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,39,No,540.0,June,Wednesday
+S057,B029,2025-06-21,C071,P021,3,95,285,UPI,Instant Noodles,Snacks,12.0,SnackWorld,38,Yes,249.0,June,Saturday
+S058,B029,2025-06-24,C078,P026,4,175,700,Card,Bath Soap,Personal Care,28.0,CarePlus,32,No,588.0,June,Tuesday
+S059,B030,2025-06-27,C085,P031,5,70,350,Cash,,,,,22,Yes,,June,Friday
+S060,B030,2025-06-30,C092,P003,1,55,55,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,27,Yes,17.0,June,Monday
+S061,B031,2025-07-03,C099,P008,2,120,240,Card,Butter 100g,Dairy,45.0,DailyDairy,42,No,150.0,July,Thursday
+S062,B031,2025-07-06,C106,P013,3,220,660,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,31,Yes,540.0,July,Sunday
+S063,B032,2025-07-09,C113,P018,4,45,180,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,38,No,40.0,July,Wednesday
+S064,B032,2025-07-12,C120,P023,5,125,625,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,24,Yes,275.0,July,Saturday
+S065,B033,2025-07-15,C127,P028,1,210,210,Cash,Detergent 1kg,Household,75.0,HomeNeeds,27,No,135.0,July,Tuesday
+S066,B033,2025-07-18,C134,P033,2,115,230,UPI,,,,,23,Yes,,July,Friday
+S067,B034,2025-07-21,C141,P005,3,75,225,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,30,No,-135.0,July,Monday
+S068,B034,2025-07-24,C148,P010,4,150,600,Cash,Bun Pack,Bakery,22.0,BakeHouse,28,Yes,512.0,July,Thursday
+S069,B035,2025-07-27,C155,P015,5,280,1400,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,23,No,1275.0,July,Sunday
+S070,B035,2025-07-30,C162,P020,1,80,80,Card,Biscuits Pack,Snacks,20.0,SnackWorld,39,Yes,60.0,July,Wednesday
+S071,B036,2025-08-02,C005,P025,2,160,320,Cash,Toothpaste,Personal Care,45.0,CarePlus,29,Yes,230.0,August,Saturday
+S072,B036,2025-08-05,C012,P030,3,260,780,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,24,Yes,540.0,August,Tuesday
+S073,B037,2025-08-08,C019,P002,4,40,160,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,43,No,20.0,August,Friday
+S074,B037,2025-08-11,C026,P007,5,110,550,Cash,Curd 500g,Dairy,25.0,DailyDairy,33,Yes,425.0,August,Monday
+S075,B038,2025-08-14,C033,P012,1,200,200,UPI,Apple 1kg,Fruits,140.0,GreenFarm,31,No,60.0,August,Thursday
+S076,B038,2025-08-17,C040,P017,2,35,70,Card,Onion 1kg,Vegetables,28.0,GreenFarm,42,Yes,14.0,August,Sunday
+S077,B039,2025-08-20,C047,P022,3,105,315,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,27,No,120.0,August,Wednesday
+S078,B039,2025-08-23,C054,P027,4,190,760,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,41,No,400.0,August,Saturday
+S079,B040,2025-08-26,C061,P032,5,85,425,Card,,,,,27,Yes,,August,Tuesday
+S080,B040,2025-08-29,C068,P004,1,60,60,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,30,No,-50.0,August,Friday
+S081,B041,2025-09-01,C075,P009,2,135,270,UPI,Bread 400g,Bakery,30.0,BakeHouse,34,Yes,210.0,September,Monday
+S082,B041,2025-09-04,C082,P014,3,250,750,Card,Orange 1kg,Fruits,70.0,GreenFarm,33,No,540.0,September,Thursday
+S083,B042,2025-09-07,C089,P019,4,65,260,Cash,Potato Chips,Snacks,18.0,SnackWorld,31,No,188.0,September,Sunday
+S084,B042,2025-09-10,C096,P024,5,145,725,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,30,Yes,550.0,September,Wednesday
+S085,B043,2025-09-13,C103,P029,1,230,230,Card,Dishwash Liquid,Household,55.0,HomeNeeds,21,No,175.0,September,Saturday
+S086,B043,2025-09-16,C110,P001,2,25,50,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,27,Yes,-450.0,September,Tuesday
+S087,B044,2025-09-19,C117,P006,3,90,270,UPI,Milk 1L,Dairy,48.0,DailyDairy,26,No,126.0,September,Friday
+S088,B044,2025-09-22,C124,P011,4,180,720,Card,Chocolate Cake,Bakery,180.0,BakeHouse,22,Yes,0.0,September,Monday
+S089,B045,2025-09-25,C131,P016,5,300,1500,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,42,No,1350.0,September,Thursday
+S090,B045,2025-09-28,C138,P021,1,95,95,UPI,Instant Noodles,Snacks,12.0,SnackWorld,38,Yes,83.0,September,Sunday
+S091,B046,2025-10-01,C145,P026,2,175,350,Card,Bath Soap,Personal Care,28.0,CarePlus,39,No,294.0,October,Wednesday
+S092,B046,2025-10-04,C152,P031,3,70,210,Cash,,,,,37,Yes,,October,Saturday
+S093,B047,2025-10-07,C159,P003,4,55,220,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,35,No,68.0,October,Tuesday
+S094,B047,2025-10-10,C002,P008,5,120,600,Card,Butter 100g,Dairy,45.0,DailyDairy,32,No,375.0,October,Friday
+S095,B048,2025-10-13,C009,P013,1,220,220,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,52,No,180.0,October,Monday
+S096,B048,2025-10-16,C016,P018,2,45,90,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,28,Yes,20.0,October,Thursday
+S097,B049,2025-10-19,C023,P023,3,125,375,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,26,No,165.0,October,Sunday
+S098,B049,2025-10-22,C030,P028,4,210,840,Cash,Detergent 1kg,Household,75.0,HomeNeeds,51,Yes,540.0,October,Wednesday
+S099,B050,2025-10-25,C037,P033,5,115,575,UPI,,,,,26,No,,October,Saturday
+S100,B050,2025-10-28,C044,P005,1,75,75,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,40,Yes,-45.0,October,Tuesday
+S101,B051,2025-10-31,C051,P010,2,150,300,Cash,Bun Pack,Bakery,22.0,BakeHouse,29,Yes,256.0,October,Friday
+S102,B051,2025-11-03,C058,P015,3,280,840,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,28,No,765.0,November,Monday
+S103,B052,2025-11-06,C065,P020,4,80,320,Card,Biscuits Pack,Snacks,20.0,SnackWorld,33,Yes,240.0,November,Thursday
+S104,B052,2025-11-09,C072,P025,5,160,800,Cash,Toothpaste,Personal Care,45.0,CarePlus,29,No,575.0,November,Sunday
+S105,B053,2025-11-12,C079,P030,1,260,260,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,28,Yes,180.0,November,Wednesday
+S106,B053,2025-11-15,C086,P002,2,40,80,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,41,No,10.0,November,Saturday
+S107,B054,2025-11-18,C093,P007,3,110,330,Cash,Curd 500g,Dairy,25.0,DailyDairy,32,No,255.0,November,Tuesday
+S108,B054,2025-11-21,C100,P012,4,200,800,UPI,Apple 1kg,Fruits,140.0,GreenFarm,33,Yes,240.0,November,Friday
+S109,B055,2025-11-24,C107,P017,5,35,175,Card,Onion 1kg,Vegetables,28.0,GreenFarm,36,No,35.0,November,Monday
+S110,B055,2025-11-27,C114,P022,1,105,105,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,25,Yes,40.0,November,Thursday
+S111,B056,2025-11-30,C121,P027,2,190,380,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,43,No,200.0,November,Sunday
+S112,B056,2025-12-03,C128,P032,3,85,255,Card,,,,,31,Yes,,December,Wednesday
+S113,B057,2025-12-06,C135,P004,4,60,240,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,40,No,-200.0,December,Saturday
+S114,B057,2025-12-09,C142,P009,5,135,675,UPI,Bread 400g,Bakery,30.0,BakeHouse,43,Yes,525.0,December,Tuesday
+S115,B058,2025-12-12,C149,P014,1,250,250,Card,Orange 1kg,Fruits,70.0,GreenFarm,31,No,180.0,December,Friday
+S116,B058,2025-12-15,C156,P019,2,65,130,Cash,Potato Chips,Snacks,18.0,SnackWorld,41,Yes,94.0,December,Monday
+S117,B059,2025-12-18,C163,P024,3,145,435,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,33,No,330.0,December,Thursday
+S118,B059,2025-12-21,C006,P029,4,230,920,Card,Dishwash Liquid,Household,55.0,HomeNeeds,36,Yes,700.0,December,Sunday
+S119,B060,2025-12-24,C013,P001,5,25,125,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,47,No,-1125.0,December,Wednesday
+S120,B060,2025-12-27,C020,P006,1,90,90,UPI,Milk 1L,Dairy,48.0,DailyDairy,30,Yes,42.0,December,Saturday
+S121,B061,2025-12-30,C027,P011,2,180,360,Card,Chocolate Cake,Bakery,180.0,BakeHouse,29,No,0.0,December,Tuesday
+S122,B061,2025-01-02,C034,P016,3,300,900,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,28,Yes,810.0,January,Thursday
+S123,B062,2025-01-05,C041,P021,4,95,380,UPI,Instant Noodles,Snacks,12.0,SnackWorld,30,No,332.0,January,Sunday
+S124,B062,2025-01-08,C048,P026,5,175,875,Card,Bath Soap,Personal Care,28.0,CarePlus,35,Yes,735.0,January,Wednesday
+S125,B063,2025-01-11,C055,P031,1,70,70,Cash,,,,,32,Yes,,January,Saturday
+S126,B063,2025-01-14,C062,P003,2,55,110,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,36,No,34.0,January,Tuesday
+S127,B064,2025-01-17,C069,P008,3,120,360,Card,Butter 100g,Dairy,45.0,DailyDairy,35,Yes,225.0,January,Friday
+S128,B064,2025-01-20,C076,P013,4,220,880,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,21,No,720.0,January,Monday
+S129,B065,2025-01-23,C083,P018,5,45,225,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,28,Yes,50.0,January,Thursday
+S130,B065,2025-01-26,C090,P023,1,125,125,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,25,Yes,55.0,January,Sunday
+S131,B066,2025-01-29,C097,P028,2,210,420,Cash,Detergent 1kg,Household,75.0,HomeNeeds,35,No,270.0,January,Wednesday
+S132,B066,2025-02-01,C104,P033,3,115,345,UPI,,,,,44,Yes,,February,Saturday
+S133,B067,2025-02-04,C111,P005,4,75,300,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,34,No,-180.0,February,Tuesday
+S134,B067,2025-02-07,C118,P010,5,150,750,Cash,Bun Pack,Bakery,22.0,BakeHouse,35,Yes,640.0,February,Friday
+S135,B068,2025-02-10,C125,P015,1,280,280,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,33,No,255.0,February,Monday
+S136,B068,2025-02-13,C132,P020,2,80,160,Card,Biscuits Pack,Snacks,20.0,SnackWorld,29,Yes,120.0,February,Thursday
+S137,B069,2025-02-16,C139,P025,3,160,480,Cash,Toothpaste,Personal Care,45.0,CarePlus,24,No,345.0,February,Sunday
+S138,B069,2025-02-19,C146,P030,4,260,1040,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,21,Yes,720.0,February,Wednesday
+S139,B070,2025-02-22,C153,P002,5,40,200,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,29,No,25.0,February,Saturday
+S140,B070,2025-02-25,C160,P007,1,110,110,Cash,Curd 500g,Dairy,25.0,DailyDairy,32,Yes,85.0,February,Tuesday
+S141,B071,2025-02-28,C003,P012,2,200,400,UPI,Apple 1kg,Fruits,140.0,GreenFarm,41,Yes,120.0,February,Friday
+S142,B071,2025-03-03,C010,P017,3,35,105,Card,Onion 1kg,Vegetables,28.0,GreenFarm,31,Yes,21.0,March,Monday
+S143,B072,2025-03-06,C017,P022,4,105,420,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,33,No,160.0,March,Thursday
+S144,B072,2025-03-09,C024,P027,5,190,950,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,42,Yes,500.0,March,Sunday
+S145,B073,2025-03-12,C031,P032,1,85,85,Card,,,,,23,No,,March,Wednesday
+S146,B073,2025-03-15,C038,P004,2,60,120,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,49,Yes,-100.0,March,Saturday
+S147,B074,2025-03-18,C045,P009,3,135,405,UPI,Bread 400g,Bakery,30.0,BakeHouse,36,No,315.0,March,Tuesday
+S148,B074,2025-03-21,C052,P014,4,250,1000,Card,Orange 1kg,Fruits,70.0,GreenFarm,34,No,720.0,March,Friday
+S149,B075,2025-03-24,C059,P019,5,65,325,Cash,Potato Chips,Snacks,18.0,SnackWorld,45,Yes,235.0,March,Monday
+S150,B075,2025-03-27,C066,P024,1,145,145,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,25,No,110.0,March,Thursday
+S151,B076,2025-03-30,C073,P029,2,230,460,Card,Dishwash Liquid,Household,55.0,HomeNeeds,40,Yes,350.0,March,Sunday
+S152,B076,2025-04-02,C080,P001,3,25,75,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,43,No,-675.0,April,Wednesday
+S153,B077,2025-04-05,C087,P006,4,90,360,UPI,Milk 1L,Dairy,48.0,DailyDairy,29,Yes,168.0,April,Saturday
+S154,B077,2025-04-08,C094,P011,5,180,900,Card,Chocolate Cake,Bakery,180.0,BakeHouse,39,Yes,0.0,April,Tuesday
+S155,B078,2025-04-11,C101,P016,1,300,300,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,29,No,270.0,April,Friday
+S156,B078,2025-04-14,C108,P021,2,95,190,UPI,Instant Noodles,Snacks,12.0,SnackWorld,23,Yes,166.0,April,Monday
+S157,B079,2025-04-17,C115,P026,3,175,525,Card,Bath Soap,Personal Care,28.0,CarePlus,32,No,441.0,April,Thursday
+S158,B079,2025-04-20,C122,P031,4,70,280,Cash,,,,,28,Yes,,April,Sunday
+S159,B080,2025-04-23,C129,P003,5,55,275,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,36,No,85.0,April,Wednesday
+S160,B080,2025-04-26,C136,P008,1,120,120,Card,Butter 100g,Dairy,45.0,DailyDairy,26,Yes,75.0,April,Saturday
+S161,B081,2025-04-29,C143,P013,2,220,440,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,27,No,360.0,April,Tuesday
+S162,B081,2025-05-02,C150,P018,3,45,135,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,44,Yes,30.0,May,Friday
+S163,B082,2025-05-05,C157,P023,4,125,500,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,30,No,220.0,May,Monday
+S164,B082,2025-05-08,C164,P028,5,210,1050,Cash,Detergent 1kg,Household,75.0,HomeNeeds,33,Yes,675.0,May,Thursday
+S165,B083,2025-05-11,C007,P033,1,115,115,UPI,,,,,45,No,,May,Sunday
+S166,B083,2025-05-14,C014,P005,2,75,150,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,34,Yes,-90.0,May,Wednesday
+S167,B084,2025-05-17,C021,P010,3,150,450,Cash,Bun Pack,Bakery,22.0,BakeHouse,35,No,384.0,May,Saturday
+S168,B084,2025-05-20,C028,P015,4,280,1120,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,44,Yes,1020.0,May,Tuesday
+S169,B085,2025-05-23,C035,P020,5,80,400,Card,Biscuits Pack,Snacks,20.0,SnackWorld,54,No,300.0,May,Friday
+S170,B085,2025-05-26,C042,P025,1,160,160,Cash,Toothpaste,Personal Care,45.0,CarePlus,57,Yes,115.0,May,Monday
+S171,B086,2025-05-29,C049,P030,2,260,520,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,53,No,360.0,May,Thursday
+S172,B086,2025-06-01,C056,P002,3,40,120,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,24,No,15.0,June,Sunday
+S173,B087,2025-06-04,C063,P007,4,110,440,Cash,Curd 500g,Dairy,25.0,DailyDairy,22,Yes,340.0,June,Wednesday
+S174,B087,2025-06-07,C070,P012,5,200,1000,UPI,Apple 1kg,Fruits,140.0,GreenFarm,23,No,300.0,June,Saturday
+S175,B088,2025-06-10,C077,P017,1,35,35,Card,Onion 1kg,Vegetables,28.0,GreenFarm,37,Yes,7.0,June,Tuesday
+S176,B088,2025-06-13,C084,P022,2,105,210,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,34,No,80.0,June,Friday
+S177,B089,2025-06-16,C091,P027,3,190,570,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,43,No,300.0,June,Monday
+S178,B089,2025-06-19,C098,P032,4,85,340,Card,,,,,26,Yes,,June,Thursday
+S179,B090,2025-06-22,C105,P004,5,60,300,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,28,No,-250.0,June,Sunday
+S180,B090,2025-06-25,C112,P009,1,135,135,UPI,Bread 400g,Bakery,30.0,BakeHouse,29,Yes,105.0,June,Wednesday
+S181,B091,2025-06-28,C119,P014,2,250,500,Card,Orange 1kg,Fruits,70.0,GreenFarm,30,No,360.0,June,Saturday
+S182,B091,2025-07-01,C126,P019,3,65,195,Cash,Potato Chips,Snacks,18.0,SnackWorld,39,Yes,141.0,July,Tuesday
+S183,B092,2025-07-04,C133,P024,4,145,580,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,34,No,440.0,July,Friday
+S184,B092,2025-07-07,C140,P029,5,230,1150,Card,Dishwash Liquid,Household,55.0,HomeNeeds,35,Yes,875.0,July,Monday
+S185,B093,2025-07-10,C147,P001,1,25,25,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,36,No,-225.0,July,Thursday
+S186,B093,2025-07-13,C154,P006,2,90,180,UPI,Milk 1L,Dairy,48.0,DailyDairy,34,Yes,84.0,July,Sunday
+S187,B094,2025-07-16,C161,P011,3,180,540,Card,Chocolate Cake,Bakery,180.0,BakeHouse,28,No,0.0,July,Wednesday
+S188,B094,2025-07-19,C004,P016,4,300,1200,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,33,No,1080.0,July,Saturday
+S189,B095,2025-07-22,C011,P021,5,95,475,UPI,Instant Noodles,Snacks,12.0,SnackWorld,38,No,415.0,July,Tuesday
+S190,B095,2025-07-25,C018,P026,1,175,175,Card,Bath Soap,Personal Care,28.0,CarePlus,39,Yes,147.0,July,Friday
+S191,B096,2025-07-28,C025,P031,2,70,140,Cash,,,,,55,No,,July,Monday
+S192,B096,2025-07-31,C032,P003,3,55,165,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,46,Yes,51.0,July,Thursday
+S193,B097,2025-08-03,C039,P008,4,120,480,Card,Butter 100g,Dairy,45.0,DailyDairy,34,No,300.0,August,Sunday
+S194,B097,2025-08-06,C046,P013,5,220,1100,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,48,Yes,900.0,August,Wednesday
+S195,B098,2025-08-09,C053,P018,1,45,45,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,26,Yes,10.0,August,Saturday
+S196,B098,2025-08-12,C060,P023,2,125,250,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,31,No,110.0,August,Tuesday
+S197,B099,2025-08-15,C067,P028,3,210,630,Cash,Detergent 1kg,Household,75.0,HomeNeeds,42,Yes,405.0,August,Friday
+S198,B099,2025-08-18,C074,P033,4,115,460,UPI,,,,,26,No,,August,Monday
+S199,B100,2025-08-21,C081,P005,5,75,375,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,25,Yes,-225.0,August,Thursday
+S201,B101,2025-08-27,C095,P015,2,280,560,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,24,No,510.0,August,Wednesday
+S202,B101,2025-08-30,C102,P020,3,80,240,Card,Biscuits Pack,Snacks,20.0,SnackWorld,37,Yes,180.0,August,Saturday
+S203,B102,2025-09-02,C109,P025,4,160,640,Cash,Toothpaste,Personal Care,45.0,CarePlus,40,No,460.0,September,Tuesday
+S204,B102,2025-09-05,C116,P030,5,260,1300,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,41,Yes,900.0,September,Friday
+S205,B103,2025-09-08,C123,P002,1,40,40,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,37,No,5.0,September,Monday
+S206,B103,2025-09-11,C130,P007,2,110,220,Cash,Curd 500g,Dairy,25.0,DailyDairy,25,Yes,170.0,September,Thursday
+S207,B104,2025-09-14,C137,P012,3,200,600,UPI,Apple 1kg,Fruits,140.0,GreenFarm,32,No,180.0,September,Sunday
+S208,B104,2025-09-17,C144,P017,4,35,140,Card,Onion 1kg,Vegetables,28.0,GreenFarm,33,Yes,28.0,September,Wednesday
+S209,B105,2025-09-20,C151,P022,5,105,525,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,25,No,200.0,September,Saturday
+S210,B105,2025-09-23,C158,P027,1,190,190,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,26,Yes,100.0,September,Tuesday
+S211,B106,2025-09-26,C001,P032,2,85,170,Card,,,,,25,Yes,,September,Friday
+S212,B106,2025-09-29,C008,P004,3,60,180,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,27,Yes,-150.0,September,Monday
+S213,B107,2025-10-02,C015,P009,4,135,540,UPI,Bread 400g,Bakery,30.0,BakeHouse,56,No,420.0,October,Thursday
+S214,B107,2025-10-05,C022,P014,5,250,1250,Card,Orange 1kg,Fruits,70.0,GreenFarm,48,Yes,900.0,October,Sunday
+S215,B108,2025-10-08,C029,P019,1,65,65,Cash,Potato Chips,Snacks,18.0,SnackWorld,37,No,47.0,October,Wednesday
+S216,B108,2025-10-11,C036,P024,2,145,290,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,39,Yes,220.0,October,Saturday
+S217,B109,2025-10-14,C043,P029,3,230,690,Card,Dishwash Liquid,Household,55.0,HomeNeeds,25,No,525.0,October,Tuesday
+S218,B109,2025-10-17,C050,P001,4,25,100,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,32,Yes,-900.0,October,Friday
+S219,B110,2025-10-20,C057,P006,5,90,450,UPI,Milk 1L,Dairy,48.0,DailyDairy,37,Yes,210.0,October,Monday
+S220,B110,2025-10-23,C064,P011,1,180,180,Card,Chocolate Cake,Bakery,180.0,BakeHouse,39,No,0.0,October,Thursday
+S221,B111,2025-10-26,C071,P016,2,300,600,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,38,Yes,540.0,October,Sunday
+S222,B111,2025-10-29,C078,P021,3,95,285,UPI,Instant Noodles,Snacks,12.0,SnackWorld,32,No,249.0,October,Wednesday
+S223,B112,2025-11-01,C085,P026,4,175,700,Card,Bath Soap,Personal Care,28.0,CarePlus,22,Yes,588.0,November,Saturday
+S224,B112,2025-11-04,C092,P031,5,70,350,Cash,,,,,27,Yes,,November,Tuesday
+S225,B113,2025-11-07,C099,P003,1,55,55,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,42,No,17.0,November,Friday
+S226,B113,2025-11-10,C106,P008,2,120,240,Card,Butter 100g,Dairy,45.0,DailyDairy,31,Yes,150.0,November,Monday
+S227,B114,2025-11-13,C113,P013,3,220,660,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,38,No,540.0,November,Thursday
+S228,B114,2025-11-16,C120,P018,4,45,180,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,24,Yes,40.0,November,Sunday
+S229,B115,2025-11-19,C127,P023,5,125,625,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,27,No,275.0,November,Wednesday
+S230,B115,2025-11-22,C134,P028,1,210,210,Cash,Detergent 1kg,Household,75.0,HomeNeeds,23,Yes,135.0,November,Saturday
+S231,B116,2025-11-25,C141,P033,2,115,230,UPI,,,,,30,No,,November,Tuesday
+S232,B116,2025-11-28,C148,P005,3,75,225,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,28,Yes,-135.0,November,Friday
+S233,B117,2025-12-01,C155,P010,4,150,600,Cash,Bun Pack,Bakery,22.0,BakeHouse,23,No,512.0,December,Monday
+S234,B117,2025-12-04,C162,P015,5,280,1400,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,39,Yes,1275.0,December,Thursday
+S235,B118,2025-12-07,C005,P020,1,80,80,Card,Biscuits Pack,Snacks,20.0,SnackWorld,29,Yes,60.0,December,Sunday
+S236,B118,2025-12-10,C012,P025,2,160,320,Cash,Toothpaste,Personal Care,45.0,CarePlus,24,Yes,230.0,December,Wednesday
+S237,B119,2025-12-13,C019,P030,3,260,780,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,43,No,540.0,December,Saturday
+S238,B119,2025-12-16,C026,P002,4,40,160,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,33,Yes,20.0,December,Tuesday
+S239,B120,2025-12-19,C033,P007,5,110,550,Cash,Curd 500g,Dairy,25.0,DailyDairy,31,No,425.0,December,Friday
+S240,B120,2025-12-22,C040,P012,1,200,200,UPI,Apple 1kg,Fruits,140.0,GreenFarm,42,Yes,60.0,December,Monday
+S241,B121,2025-12-25,C047,P017,2,35,70,Card,Onion 1kg,Vegetables,28.0,GreenFarm,27,No,14.0,December,Thursday
+S242,B121,2025-12-28,C054,P022,3,105,315,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,41,No,120.0,December,Sunday
+S243,B122,2025-12-31,C061,P027,4,190,760,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,27,Yes,400.0,December,Wednesday
+S244,B122,2025-01-03,C068,P032,5,85,425,Card,,,,,30,No,,January,Friday
+S245,B123,2025-01-06,C075,P004,1,60,60,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,34,Yes,-50.0,January,Monday
+S246,B123,2025-01-09,C082,P009,2,135,270,UPI,Bread 400g,Bakery,30.0,BakeHouse,33,No,210.0,January,Thursday
+S247,B124,2025-01-12,C089,P014,3,250,750,Card,Orange 1kg,Fruits,70.0,GreenFarm,31,No,540.0,January,Sunday
+S248,B124,2025-01-15,C096,P019,4,65,260,Cash,Potato Chips,Snacks,18.0,SnackWorld,30,Yes,188.0,January,Wednesday
+S249,B125,2025-01-18,C103,P024,5,145,725,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,21,No,550.0,January,Saturday
+S250,B125,2025-01-21,C110,P029,1,230,230,Card,Dishwash Liquid,Household,55.0,HomeNeeds,27,Yes,175.0,January,Tuesday
+S251,B126,2025-01-24,C117,P001,2,25,50,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,26,No,-450.0,January,Friday
+S252,B126,2025-01-27,C124,P006,3,90,270,UPI,Milk 1L,Dairy,48.0,DailyDairy,22,Yes,126.0,January,Monday
+S253,B127,2025-01-30,C131,P011,4,180,720,Card,Chocolate Cake,Bakery,180.0,BakeHouse,42,No,0.0,January,Thursday
+S254,B127,2025-02-02,C138,P016,5,300,1500,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,38,Yes,1350.0,February,Sunday
+S255,B128,2025-02-05,C145,P021,1,95,95,UPI,Instant Noodles,Snacks,12.0,SnackWorld,39,No,83.0,February,Wednesday
+S256,B128,2025-02-08,C152,P026,2,175,350,Card,Bath Soap,Personal Care,28.0,CarePlus,37,Yes,294.0,February,Saturday
+S257,B129,2025-02-11,C159,P031,3,70,210,Cash,,,,,35,No,,February,Tuesday
+S258,B129,2025-02-14,C002,P003,4,55,220,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,32,No,68.0,February,Friday
+S259,B130,2025-02-17,C009,P008,5,120,600,Card,Butter 100g,Dairy,45.0,DailyDairy,52,No,375.0,February,Monday
+S260,B130,2025-02-20,C016,P013,1,220,220,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,28,Yes,180.0,February,Thursday
+S261,B131,2025-02-23,C023,P018,2,45,90,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,26,No,20.0,February,Sunday
+S262,B131,2025-02-26,C030,P023,3,125,375,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,51,Yes,165.0,February,Wednesday
+S263,B132,2025-03-01,C037,P028,4,210,840,Cash,Detergent 1kg,Household,75.0,HomeNeeds,26,No,540.0,March,Saturday
+S264,B132,2025-03-04,C044,P033,5,115,575,UPI,,,,,40,Yes,,March,Tuesday
+S265,B133,2025-03-07,C051,P005,1,75,75,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,29,Yes,-45.0,March,Friday
+S266,B133,2025-03-10,C058,P010,2,150,300,Cash,Bun Pack,Bakery,22.0,BakeHouse,28,No,256.0,March,Monday
+S267,B134,2025-03-13,C065,P015,3,280,840,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,33,Yes,765.0,March,Thursday
+S268,B134,2025-03-16,C072,P020,4,80,320,Card,Biscuits Pack,Snacks,20.0,SnackWorld,29,No,240.0,March,Sunday
+S269,B135,2025-03-19,C079,P025,5,160,800,Cash,Toothpaste,Personal Care,45.0,CarePlus,28,Yes,575.0,March,Wednesday
+S270,B135,2025-03-22,C086,P030,1,260,260,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,41,No,180.0,March,Saturday
+S271,B136,2025-03-25,C093,P002,2,40,80,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,32,No,10.0,March,Tuesday
+S272,B136,2025-03-28,C100,P007,3,110,330,Cash,Curd 500g,Dairy,25.0,DailyDairy,33,Yes,255.0,March,Friday
+S273,B137,2025-03-31,C107,P012,4,200,800,UPI,Apple 1kg,Fruits,140.0,GreenFarm,36,No,240.0,March,Monday
+S274,B137,2025-04-03,C114,P017,5,35,175,Card,Onion 1kg,Vegetables,28.0,GreenFarm,25,Yes,35.0,April,Thursday
+S275,B138,2025-04-06,C121,P022,1,105,105,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,43,No,40.0,April,Sunday
+S276,B138,2025-04-09,C128,P027,2,190,380,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,31,Yes,200.0,April,Wednesday
+S277,B139,2025-04-12,C135,P032,3,85,255,Card,,,,,40,No,,April,Saturday
+S278,B139,2025-04-15,C142,P004,4,60,240,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,43,Yes,-200.0,April,Tuesday
+S279,B140,2025-04-18,C149,P009,5,135,675,UPI,Bread 400g,Bakery,30.0,BakeHouse,31,No,525.0,April,Friday
+S280,B140,2025-04-21,C156,P014,1,250,250,Card,Orange 1kg,Fruits,70.0,GreenFarm,41,Yes,180.0,April,Monday
+S281,B141,2025-04-24,C163,P019,2,65,130,Cash,Potato Chips,Snacks,18.0,SnackWorld,33,No,94.0,April,Thursday
+S282,B141,2025-04-27,C006,P024,3,145,435,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,36,Yes,330.0,April,Sunday
+S283,B142,2025-04-30,C013,P029,4,230,920,Card,Dishwash Liquid,Household,55.0,HomeNeeds,47,No,700.0,April,Wednesday
+S284,B142,2025-05-03,C020,P001,5,25,125,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,30,Yes,-1125.0,May,Saturday
+S285,B143,2025-05-06,C027,P006,1,90,90,UPI,Milk 1L,Dairy,48.0,DailyDairy,29,No,42.0,May,Tuesday
+S286,B143,2025-05-09,C034,P011,2,180,360,Card,Chocolate Cake,Bakery,180.0,BakeHouse,28,Yes,0.0,May,Friday
+S287,B144,2025-05-12,C041,P016,3,300,900,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,30,No,810.0,May,Monday
+S288,B144,2025-05-15,C048,P021,4,95,380,UPI,Instant Noodles,Snacks,12.0,SnackWorld,35,Yes,332.0,May,Thursday
+S289,B145,2025-05-18,C055,P026,5,175,875,Card,Bath Soap,Personal Care,28.0,CarePlus,32,Yes,735.0,May,Sunday
+S290,B145,2025-05-21,C062,P031,1,70,70,Cash,,,,,36,No,,May,Wednesday
+S291,B146,2025-05-24,C069,P003,2,55,110,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,35,Yes,34.0,May,Saturday
+S292,B146,2025-05-27,C076,P008,3,120,360,Card,Butter 100g,Dairy,45.0,DailyDairy,21,No,225.0,May,Tuesday
+S293,B147,2025-05-30,C083,P013,4,220,880,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,28,Yes,720.0,May,Friday
+S294,B147,2025-06-02,C090,P018,5,45,225,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,25,Yes,50.0,June,Monday
+S295,B148,2025-06-05,C097,P023,1,125,125,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,35,No,55.0,June,Thursday
+S296,B148,2025-06-08,C104,P028,2,210,420,Cash,Detergent 1kg,Household,75.0,HomeNeeds,44,Yes,270.0,June,Sunday
+S297,B149,2025-06-11,C111,P033,3,115,345,UPI,,,,,34,No,,June,Wednesday
+S298,B149,2025-06-14,C118,P005,4,75,300,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,35,Yes,-180.0,June,Saturday
+S299,B150,2025-06-17,C125,P010,5,150,750,Cash,Bun Pack,Bakery,22.0,BakeHouse,33,No,640.0,June,Tuesday
+S300,B150,2025-06-20,C132,P015,1,280,280,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,29,Yes,255.0,June,Friday
+S301,B151,2025-06-23,C139,P020,2,80,160,Card,Biscuits Pack,Snacks,20.0,SnackWorld,24,No,120.0,June,Monday
+S302,B151,2025-06-26,C146,P025,3,160,480,Cash,Toothpaste,Personal Care,45.0,CarePlus,21,Yes,345.0,June,Thursday
+S303,B152,2025-06-29,C153,P030,4,260,1040,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,29,No,720.0,June,Sunday
+S304,B152,2025-07-02,C160,P002,5,40,200,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,32,Yes,25.0,July,Wednesday
+S305,B153,2025-07-05,C003,P007,1,110,110,Cash,Curd 500g,Dairy,25.0,DailyDairy,41,Yes,85.0,July,Saturday
+S306,B153,2025-07-08,C010,P012,2,200,400,UPI,Apple 1kg,Fruits,140.0,GreenFarm,31,Yes,120.0,July,Tuesday
+S307,B154,2025-07-11,C017,P017,3,35,105,Card,Onion 1kg,Vegetables,28.0,GreenFarm,33,No,21.0,July,Friday
+S308,B154,2025-07-14,C024,P022,4,105,420,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,42,Yes,160.0,July,Monday
+S309,B155,2025-07-17,C031,P027,5,190,950,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,23,No,500.0,July,Thursday
+S310,B155,2025-07-20,C038,P032,1,85,85,Card,,,,,49,Yes,,July,Sunday
+S311,B156,2025-07-23,C045,P004,2,60,120,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,36,No,-100.0,July,Wednesday
+S312,B156,2025-07-26,C052,P009,3,135,405,UPI,Bread 400g,Bakery,30.0,BakeHouse,34,No,315.0,July,Saturday
+S313,B157,2025-07-29,C059,P014,4,250,1000,Card,Orange 1kg,Fruits,70.0,GreenFarm,45,Yes,720.0,July,Tuesday
+S314,B157,2025-08-01,C066,P019,5,65,325,Cash,Potato Chips,Snacks,18.0,SnackWorld,25,No,235.0,August,Friday
+S315,B158,2025-08-04,C073,P024,1,145,145,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,40,Yes,110.0,August,Monday
+S316,B158,2025-08-07,C080,P029,2,230,460,Card,Dishwash Liquid,Household,55.0,HomeNeeds,43,No,350.0,August,Thursday
+S317,B159,2025-08-10,C087,P001,3,25,75,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,29,Yes,-675.0,August,Sunday
+S318,B159,2025-08-13,C094,P006,4,90,360,UPI,Milk 1L,Dairy,48.0,DailyDairy,39,Yes,168.0,August,Wednesday
+S319,B160,2025-08-16,C101,P011,5,180,900,Card,Chocolate Cake,Bakery,180.0,BakeHouse,29,No,0.0,August,Saturday
+S320,B160,2025-08-19,C108,P016,1,300,300,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,23,Yes,270.0,August,Tuesday
+S321,B161,2025-08-22,C115,P021,2,95,190,UPI,Instant Noodles,Snacks,12.0,SnackWorld,32,No,166.0,August,Friday
+S322,B161,2025-08-25,C122,P026,3,175,525,Card,Bath Soap,Personal Care,28.0,CarePlus,28,Yes,441.0,August,Monday
+S323,B162,2025-08-28,C129,P031,4,70,280,Cash,,,,,36,No,,August,Thursday
+S324,B162,2025-08-31,C136,P003,5,55,275,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,26,Yes,85.0,August,Sunday
+S325,B163,2025-09-03,C143,P008,1,120,120,Card,Butter 100g,Dairy,45.0,DailyDairy,27,No,75.0,September,Wednesday
+S326,B163,2025-09-06,C150,P013,2,220,440,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,44,Yes,360.0,September,Saturday
+S327,B164,2025-09-09,C157,P018,3,45,135,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,30,No,30.0,September,Tuesday
+S328,B164,2025-09-12,C164,P023,4,125,500,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,33,Yes,220.0,September,Friday
+S329,B165,2025-09-15,C007,P028,5,210,1050,Cash,Detergent 1kg,Household,75.0,HomeNeeds,45,No,675.0,September,Monday
+S330,B165,2025-09-18,C014,P033,1,115,115,UPI,,,,,34,Yes,,September,Thursday
+S331,B166,2025-09-21,C021,P005,2,75,150,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,35,No,-90.0,September,Sunday
+S332,B166,2025-09-24,C028,P010,3,150,450,Cash,Bun Pack,Bakery,22.0,BakeHouse,44,Yes,384.0,September,Wednesday
+S333,B167,2025-09-27,C035,P015,4,280,1120,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,54,No,1020.0,September,Saturday
+S334,B167,2025-09-30,C042,P020,5,80,400,Card,Biscuits Pack,Snacks,20.0,SnackWorld,57,Yes,300.0,September,Tuesday
+S335,B168,2025-10-03,C049,P025,1,160,160,Cash,Toothpaste,Personal Care,45.0,CarePlus,53,No,115.0,October,Friday
+S336,B168,2025-10-06,C056,P030,2,260,520,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,24,No,360.0,October,Monday
+S337,B169,2025-10-09,C063,P002,3,40,120,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,22,Yes,15.0,October,Thursday
+S338,B169,2025-10-12,C070,P007,4,110,440,Cash,Curd 500g,Dairy,25.0,DailyDairy,23,No,340.0,October,Sunday
+S339,B170,2025-10-15,C077,P012,5,200,1000,UPI,Apple 1kg,Fruits,140.0,GreenFarm,37,Yes,300.0,October,Wednesday
+S340,B170,2025-10-18,C084,P017,1,35,35,Card,Onion 1kg,Vegetables,28.0,GreenFarm,34,No,7.0,October,Saturday
+S341,B171,2025-10-21,C091,P022,2,105,210,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,43,No,80.0,October,Tuesday
+S342,B171,2025-10-24,C098,P027,3,190,570,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,26,Yes,300.0,October,Friday
+S343,B172,2025-10-27,C105,P032,4,85,340,Card,,,,,28,No,,October,Monday
+S344,B172,2025-10-30,C112,P004,5,60,300,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,29,Yes,-250.0,October,Thursday
+S345,B173,2025-11-02,C119,P009,1,135,135,UPI,Bread 400g,Bakery,30.0,BakeHouse,30,No,105.0,November,Sunday
+S346,B173,2025-11-05,C126,P014,2,250,500,Card,Orange 1kg,Fruits,70.0,GreenFarm,39,Yes,360.0,November,Wednesday
+S347,B174,2025-11-08,C133,P019,3,65,195,Cash,Potato Chips,Snacks,18.0,SnackWorld,34,No,141.0,November,Saturday
+S348,B174,2025-11-11,C140,P024,4,145,580,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,35,Yes,440.0,November,Tuesday
+S349,B175,2025-11-14,C147,P029,5,230,1150,Card,Dishwash Liquid,Household,55.0,HomeNeeds,36,No,875.0,November,Friday
+S350,B175,2025-11-17,C154,P001,1,25,25,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,34,Yes,-225.0,November,Monday
+S351,B176,2025-11-20,C161,P006,2,90,180,UPI,Milk 1L,Dairy,48.0,DailyDairy,28,No,84.0,November,Thursday
+S352,B176,2025-11-23,C004,P011,3,180,540,Card,Chocolate Cake,Bakery,180.0,BakeHouse,33,No,0.0,November,Sunday
+S353,B177,2025-11-26,C011,P016,4,300,1200,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,38,No,1080.0,November,Wednesday
+S354,B177,2025-11-29,C018,P021,5,95,475,UPI,Instant Noodles,Snacks,12.0,SnackWorld,39,Yes,415.0,November,Saturday
+S355,B178,2025-12-02,C025,P026,1,175,175,Card,Bath Soap,Personal Care,28.0,CarePlus,55,No,147.0,December,Tuesday
+S356,B178,2025-12-05,C032,P031,2,70,140,Cash,,,,,46,Yes,,December,Friday
+S357,B179,2025-12-08,C039,P003,3,55,165,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,34,No,51.0,December,Monday
+S358,B179,2025-12-11,C046,P008,4,120,480,Card,Butter 100g,Dairy,45.0,DailyDairy,48,Yes,300.0,December,Thursday
+S359,B180,2025-12-14,C053,P013,5,220,1100,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,26,Yes,900.0,December,Sunday
+S360,B180,2025-12-17,C060,P018,1,45,45,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,31,No,10.0,December,Wednesday
+S361,B181,2025-12-20,C067,P023,2,125,250,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,42,Yes,110.0,December,Saturday
+S362,B181,2025-12-23,C074,P028,3,210,630,Cash,Detergent 1kg,Household,75.0,HomeNeeds,26,No,405.0,December,Tuesday
+S363,B182,2025-12-26,C081,P033,4,115,460,UPI,,,,,25,Yes,,December,Friday
+S364,B182,2025-12-29,C088,P005,5,75,375,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,36,Yes,-225.0,December,Monday
+S365,B183,2025-01-04,C095,P010,1,150,150,Cash,Bun Pack,Bakery,22.0,BakeHouse,24,No,128.0,January,Saturday
+S366,B183,2025-01-07,C102,P015,2,280,560,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,37,Yes,510.0,January,Tuesday
+S367,B184,2025-01-10,C109,P020,3,80,240,Card,Biscuits Pack,Snacks,20.0,SnackWorld,40,No,180.0,January,Friday
+S368,B184,2025-01-13,C116,P025,4,160,640,Cash,Toothpaste,Personal Care,45.0,CarePlus,41,Yes,460.0,January,Monday
+S369,B185,2025-01-16,C123,P030,5,260,1300,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,37,No,900.0,January,Thursday
+S370,B185,2025-01-19,C130,P002,1,40,40,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,25,Yes,5.0,January,Sunday
+S371,B186,2025-01-22,C137,P007,2,110,220,Cash,Curd 500g,Dairy,25.0,DailyDairy,32,No,170.0,January,Wednesday
+S372,B186,2025-01-25,C144,P012,3,200,600,UPI,Apple 1kg,Fruits,140.0,GreenFarm,33,Yes,180.0,January,Saturday
+S373,B187,2025-01-28,C151,P017,4,35,140,Card,Onion 1kg,Vegetables,28.0,GreenFarm,25,No,28.0,January,Tuesday
+S374,B187,2025-01-31,C158,P022,5,105,525,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,26,Yes,200.0,January,Friday
+S375,B188,2025-02-03,C001,P027,1,190,190,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,25,Yes,100.0,February,Monday
+S376,B188,2025-02-06,C008,P032,2,85,170,Card,,,,,27,Yes,,February,Thursday
+S377,B189,2025-02-09,C015,P004,3,60,180,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,56,No,-150.0,February,Sunday
+S378,B189,2025-02-12,C022,P009,4,135,540,UPI,Bread 400g,Bakery,30.0,BakeHouse,48,Yes,420.0,February,Wednesday
+S379,B190,2025-02-15,C029,P014,5,250,1250,Card,Orange 1kg,Fruits,70.0,GreenFarm,37,No,900.0,February,Saturday
+S380,B190,2025-02-18,C036,P019,1,65,65,Cash,Potato Chips,Snacks,18.0,SnackWorld,39,Yes,47.0,February,Tuesday
+S381,B191,2025-02-21,C043,P024,2,145,290,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,25,No,220.0,February,Friday
+S382,B191,2025-02-24,C050,P029,3,230,690,Card,Dishwash Liquid,Household,55.0,HomeNeeds,32,Yes,525.0,February,Monday
+S383,B192,2025-02-27,C057,P001,4,25,100,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,37,Yes,-900.0,February,Thursday
+S384,B192,2025-03-02,C064,P006,5,90,450,UPI,Milk 1L,Dairy,48.0,DailyDairy,39,No,210.0,March,Sunday
+S385,B193,2025-03-05,C071,P011,1,180,180,Card,Chocolate Cake,Bakery,180.0,BakeHouse,38,Yes,0.0,March,Wednesday
+S386,B193,2025-03-08,C078,P016,2,300,600,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,32,No,540.0,March,Saturday
+S387,B194,2025-03-11,C085,P021,3,95,285,UPI,Instant Noodles,Snacks,12.0,SnackWorld,22,Yes,249.0,March,Tuesday
+S388,B194,2025-03-14,C092,P026,4,175,700,Card,Bath Soap,Personal Care,28.0,CarePlus,27,Yes,588.0,March,Friday
+S389,B195,2025-03-17,C099,P031,5,70,350,Cash,,,,,42,No,,March,Monday
+S390,B195,2025-03-20,C106,P003,1,55,55,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,31,Yes,17.0,March,Thursday
+S391,B196,2025-03-23,C113,P008,2,120,240,Card,Butter 100g,Dairy,45.0,DailyDairy,38,No,150.0,March,Sunday
+S392,B196,2025-03-26,C120,P013,3,220,660,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,24,Yes,540.0,March,Wednesday
+S393,B197,2025-03-29,C127,P018,4,45,180,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,27,No,40.0,March,Saturday
+S394,B197,2025-04-01,C134,P023,5,125,625,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,23,Yes,275.0,April,Tuesday
+S395,B198,2025-04-04,C141,P028,1,210,210,Cash,Detergent 1kg,Household,75.0,HomeNeeds,30,No,135.0,April,Friday
+S396,B198,2025-04-07,C148,P033,2,115,230,UPI,,,,,28,Yes,,April,Monday
+S397,B199,2025-04-10,C155,P005,3,75,225,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,23,No,-135.0,April,Thursday
+S398,B199,2025-04-13,C162,P010,4,150,600,Cash,Bun Pack,Bakery,22.0,BakeHouse,39,Yes,512.0,April,Sunday
+S399,B200,2025-04-16,C005,P015,5,280,1400,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,29,Yes,1275.0,April,Wednesday
+S400,B200,2025-04-19,C012,P020,1,80,80,Card,Biscuits Pack,Snacks,20.0,SnackWorld,24,Yes,60.0,April,Saturday
+S401,B201,2025-04-22,C019,P025,2,160,320,Cash,Toothpaste,Personal Care,45.0,CarePlus,43,No,230.0,April,Tuesday
+S402,B201,2025-04-25,C026,P030,3,260,780,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,33,Yes,540.0,April,Friday
+S403,B202,2025-04-28,C033,P002,4,40,160,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,31,No,20.0,April,Monday
+S404,B202,2025-05-01,C040,P007,5,110,550,Cash,Curd 500g,Dairy,25.0,DailyDairy,42,Yes,425.0,May,Thursday
+S405,B203,2025-05-04,C047,P012,1,200,200,UPI,Apple 1kg,Fruits,140.0,GreenFarm,27,No,60.0,May,Sunday
+S406,B203,2025-05-07,C054,P017,2,35,70,Card,Onion 1kg,Vegetables,28.0,GreenFarm,41,No,14.0,May,Wednesday
+S407,B204,2025-05-10,C061,P022,3,105,315,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,27,Yes,120.0,May,Saturday
+S408,B204,2025-05-13,C068,P027,4,190,760,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,30,No,400.0,May,Tuesday
+S409,B205,2025-05-16,C075,P032,5,85,425,Card,,,,,34,Yes,,May,Friday
+S410,B205,2025-05-19,C082,P004,1,60,60,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,33,No,-50.0,May,Monday
+S411,B206,2025-05-22,C089,P009,2,135,270,UPI,Bread 400g,Bakery,30.0,BakeHouse,31,No,210.0,May,Thursday
+S412,B206,2025-05-25,C096,P014,3,250,750,Card,Orange 1kg,Fruits,70.0,GreenFarm,30,Yes,540.0,May,Sunday
+S413,B207,2025-05-28,C103,P019,4,65,260,Cash,Potato Chips,Snacks,18.0,SnackWorld,21,No,188.0,May,Wednesday
+S414,B207,2025-05-31,C110,P024,5,145,725,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,27,Yes,550.0,May,Saturday
+S415,B208,2025-06-03,C117,P029,1,230,230,Card,Dishwash Liquid,Household,55.0,HomeNeeds,26,No,175.0,June,Tuesday
+S416,B208,2025-06-06,C124,P001,2,25,50,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,22,Yes,-450.0,June,Friday
+S417,B209,2025-06-09,C131,P006,3,90,270,UPI,Milk 1L,Dairy,48.0,DailyDairy,42,No,126.0,June,Monday
+S418,B209,2025-06-12,C138,P011,4,180,720,Card,Chocolate Cake,Bakery,180.0,BakeHouse,38,Yes,0.0,June,Thursday
+S419,B210,2025-06-15,C145,P016,5,300,1500,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,39,No,1350.0,June,Sunday
+S420,B210,2025-06-18,C152,P021,1,95,95,UPI,Instant Noodles,Snacks,12.0,SnackWorld,37,Yes,83.0,June,Wednesday
+S421,B211,2025-06-21,C159,P026,2,175,350,Card,Bath Soap,Personal Care,28.0,CarePlus,35,No,294.0,June,Saturday
+S422,B211,2025-06-24,C002,P031,3,70,210,Cash,,,,,32,No,,June,Tuesday
+S423,B212,2025-06-27,C009,P003,4,55,220,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,52,No,68.0,June,Friday
+S424,B212,2025-06-30,C016,P008,5,120,600,Card,Butter 100g,Dairy,45.0,DailyDairy,28,Yes,375.0,June,Monday
+S425,B213,2025-07-03,C023,P013,1,220,220,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,26,No,180.0,July,Thursday
+S426,B213,2025-07-06,C030,P018,2,45,90,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,51,Yes,20.0,July,Sunday
+S427,B214,2025-07-09,C037,P023,3,125,375,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,26,No,165.0,July,Wednesday
+S428,B214,2025-07-12,C044,P028,4,210,840,Cash,Detergent 1kg,Household,75.0,HomeNeeds,40,Yes,540.0,July,Saturday
+S429,B215,2025-07-15,C051,P033,5,115,575,UPI,,,,,29,Yes,,July,Tuesday
+S430,B215,2025-07-18,C058,P005,1,75,75,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,28,No,-45.0,July,Friday
+S431,B216,2025-07-21,C065,P010,2,150,300,Cash,Bun Pack,Bakery,22.0,BakeHouse,33,Yes,256.0,July,Monday
+S432,B216,2025-07-24,C072,P015,3,280,840,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,29,No,765.0,July,Thursday
+S433,B217,2025-07-27,C079,P020,4,80,320,Card,Biscuits Pack,Snacks,20.0,SnackWorld,28,Yes,240.0,July,Sunday
+S434,B217,2025-07-30,C086,P025,5,160,800,Cash,Toothpaste,Personal Care,45.0,CarePlus,41,No,575.0,July,Wednesday
+S435,B218,2025-08-02,C093,P030,1,260,260,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,32,No,180.0,August,Saturday
+S436,B218,2025-08-05,C100,P002,2,40,80,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,33,Yes,10.0,August,Tuesday
+S437,B219,2025-08-08,C107,P007,3,110,330,Cash,Curd 500g,Dairy,25.0,DailyDairy,36,No,255.0,August,Friday
+S438,B219,2025-08-11,C114,P012,4,200,800,UPI,Apple 1kg,Fruits,140.0,GreenFarm,25,Yes,240.0,August,Monday
+S439,B220,2025-08-14,C121,P017,5,35,175,Card,Onion 1kg,Vegetables,28.0,GreenFarm,43,No,35.0,August,Thursday
+S440,B220,2025-08-17,C128,P022,1,105,105,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,31,Yes,40.0,August,Sunday
+S441,B221,2025-08-20,C135,P027,2,190,380,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,40,No,200.0,August,Wednesday
+S442,B221,2025-08-23,C142,P032,3,85,255,Card,,,,,43,Yes,,August,Saturday
+S443,B222,2025-08-26,C149,P004,4,60,240,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,31,No,-200.0,August,Tuesday
+S444,B222,2025-08-29,C156,P009,5,135,675,UPI,Bread 400g,Bakery,30.0,BakeHouse,41,Yes,525.0,August,Friday
+S445,B223,2025-09-01,C163,P014,1,250,250,Card,Orange 1kg,Fruits,70.0,GreenFarm,33,No,180.0,September,Monday
+S446,B223,2025-09-04,C006,P019,2,65,130,Cash,Potato Chips,Snacks,18.0,SnackWorld,36,Yes,94.0,September,Thursday
+S447,B224,2025-09-07,C013,P024,3,145,435,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,47,No,330.0,September,Sunday
+S448,B224,2025-09-10,C020,P029,4,230,920,Card,Dishwash Liquid,Household,55.0,HomeNeeds,30,Yes,700.0,September,Wednesday
+S449,B225,2025-09-13,C027,P001,5,25,125,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,29,No,-1125.0,September,Saturday
+S450,B225,2025-09-16,C034,P006,1,90,90,UPI,Milk 1L,Dairy,48.0,DailyDairy,28,Yes,42.0,September,Tuesday
+S451,B226,2025-09-19,C041,P011,2,180,360,Card,Chocolate Cake,Bakery,180.0,BakeHouse,30,No,0.0,September,Friday
+S452,B226,2025-09-22,C048,P016,3,300,900,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,35,Yes,810.0,September,Monday
+S453,B227,2025-09-25,C055,P021,4,95,380,UPI,Instant Noodles,Snacks,12.0,SnackWorld,32,Yes,332.0,September,Thursday
+S454,B227,2025-09-28,C062,P026,5,175,875,Card,Bath Soap,Personal Care,28.0,CarePlus,36,No,735.0,September,Sunday
+S455,B228,2025-10-01,C069,P031,1,70,70,Cash,,,,,35,Yes,,October,Wednesday
+S456,B228,2025-10-04,C076,P003,2,55,110,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,21,No,34.0,October,Saturday
+S457,B229,2025-10-07,C083,P008,3,120,360,Card,Butter 100g,Dairy,45.0,DailyDairy,28,Yes,225.0,October,Tuesday
+S458,B229,2025-10-10,C090,P013,4,220,880,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,25,Yes,720.0,October,Friday
+S459,B230,2025-10-13,C097,P018,5,45,225,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,35,No,50.0,October,Monday
+S460,B230,2025-10-16,C104,P023,1,125,125,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,44,Yes,55.0,October,Thursday
+S461,B231,2025-10-19,C111,P028,2,210,420,Cash,Detergent 1kg,Household,75.0,HomeNeeds,34,No,270.0,October,Sunday
+S462,B231,2025-10-22,C118,P033,3,115,345,UPI,,,,,35,Yes,,October,Wednesday
+S463,B232,2025-10-25,C125,P005,4,75,300,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,33,No,-180.0,October,Saturday
+S464,B232,2025-10-28,C132,P010,5,150,750,Cash,Bun Pack,Bakery,22.0,BakeHouse,29,Yes,640.0,October,Tuesday
+S465,B233,2025-10-31,C139,P015,1,280,280,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,24,No,255.0,October,Friday
+S466,B233,2025-11-03,C146,P020,2,80,160,Card,Biscuits Pack,Snacks,20.0,SnackWorld,21,Yes,120.0,November,Monday
+S467,B234,2025-11-06,C153,P025,3,160,480,Cash,Toothpaste,Personal Care,45.0,CarePlus,29,No,345.0,November,Thursday
+S468,B234,2025-11-09,C160,P030,4,260,1040,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,32,Yes,720.0,November,Sunday
+S469,B235,2025-11-12,C003,P002,5,40,200,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,41,Yes,25.0,November,Wednesday
+S470,B235,2025-11-15,C010,P007,1,110,110,Cash,Curd 500g,Dairy,25.0,DailyDairy,31,Yes,85.0,November,Saturday
+S471,B236,2025-11-18,C017,P012,2,200,400,UPI,Apple 1kg,Fruits,140.0,GreenFarm,33,No,120.0,November,Tuesday
+S472,B236,2025-11-21,C024,P017,3,35,105,Card,Onion 1kg,Vegetables,28.0,GreenFarm,42,Yes,21.0,November,Friday
+S473,B237,2025-11-24,C031,P022,4,105,420,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,23,No,160.0,November,Monday
+S474,B237,2025-11-27,C038,P027,5,190,950,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,49,Yes,500.0,November,Thursday
+S475,B238,2025-11-30,C045,P032,1,85,85,Card,,,,,36,No,,November,Sunday
+S476,B238,2025-12-03,C052,P004,2,60,120,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,34,No,-100.0,December,Wednesday
+S477,B239,2025-12-06,C059,P009,3,135,405,UPI,Bread 400g,Bakery,30.0,BakeHouse,45,Yes,315.0,December,Saturday
+S478,B239,2025-12-09,C066,P014,4,250,1000,Card,Orange 1kg,Fruits,70.0,GreenFarm,25,No,720.0,December,Tuesday
+S479,B240,2025-12-12,C073,P019,5,65,325,Cash,Potato Chips,Snacks,18.0,SnackWorld,40,Yes,235.0,December,Friday
+S480,B240,2025-12-15,C080,P024,1,145,145,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,43,No,110.0,December,Monday
+S481,B241,2025-12-18,C087,P029,2,230,460,Card,Dishwash Liquid,Household,55.0,HomeNeeds,29,Yes,350.0,December,Thursday
+S482,B241,2025-12-21,C094,P001,3,25,75,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,39,Yes,-675.0,December,Sunday
+S483,B242,2025-12-24,C101,P006,4,90,360,UPI,Milk 1L,Dairy,48.0,DailyDairy,29,No,168.0,December,Wednesday
+S484,B242,2025-12-27,C108,P011,5,180,900,Card,Chocolate Cake,Bakery,180.0,BakeHouse,23,Yes,0.0,December,Saturday
+S485,B243,2025-12-30,C115,P016,1,300,300,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,32,No,270.0,December,Tuesday
+S486,B243,2025-01-02,C122,P021,2,95,190,UPI,Instant Noodles,Snacks,12.0,SnackWorld,28,Yes,166.0,January,Thursday
+S487,B244,2025-01-05,C129,P026,3,175,525,Card,Bath Soap,Personal Care,28.0,CarePlus,36,No,441.0,January,Sunday
+S488,B244,2025-01-08,C136,P031,4,70,280,Cash,,,,,26,Yes,,January,Wednesday
+S489,B245,2025-01-11,C143,P003,5,55,275,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,27,No,85.0,January,Saturday
+S490,B245,2025-01-14,C150,P008,1,120,120,Card,Butter 100g,Dairy,45.0,DailyDairy,44,Yes,75.0,January,Tuesday
+S491,B246,2025-01-17,C157,P013,2,220,440,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,30,No,360.0,January,Friday
+S492,B246,2025-01-20,C164,P018,3,45,135,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,33,Yes,30.0,January,Monday
+S493,B247,2025-01-23,C007,P023,4,125,500,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,45,No,220.0,January,Thursday
+S494,B247,2025-01-26,C014,P028,5,210,1050,Cash,Detergent 1kg,Household,75.0,HomeNeeds,34,Yes,675.0,January,Sunday
+S495,B248,2025-01-29,C021,P033,1,115,115,UPI,,,,,35,No,,January,Wednesday
+S496,B248,2025-02-01,C028,P005,2,75,150,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,44,Yes,-90.0,February,Saturday
+S497,B249,2025-02-04,C035,P010,3,150,450,Cash,Bun Pack,Bakery,22.0,BakeHouse,54,No,384.0,February,Tuesday
+S498,B249,2025-02-07,C042,P015,4,280,1120,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,57,Yes,1020.0,February,Friday
+S499,B250,2025-02-10,C049,P020,5,80,400,Card,Biscuits Pack,Snacks,20.0,SnackWorld,53,No,300.0,February,Monday
+S500,B250,2025-02-13,C056,P025,1,160,160,Cash,Toothpaste,Personal Care,45.0,CarePlus,24,No,115.0,February,Thursday
+S501,B251,2025-02-16,C063,P030,2,260,520,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,22,Yes,360.0,February,Sunday
+S502,B251,2025-02-19,C070,P002,3,40,120,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,23,No,15.0,February,Wednesday
+S503,B252,2025-02-22,C077,P007,4,110,440,Cash,Curd 500g,Dairy,25.0,DailyDairy,37,Yes,340.0,February,Saturday
+S504,B252,2025-02-25,C084,P012,5,200,1000,UPI,Apple 1kg,Fruits,140.0,GreenFarm,34,No,300.0,February,Tuesday
+S505,B253,2025-02-28,C091,P017,1,35,35,Card,Onion 1kg,Vegetables,28.0,GreenFarm,43,No,7.0,February,Friday
+S506,B253,2025-03-03,C098,P022,2,105,210,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,26,Yes,80.0,March,Monday
+S507,B254,2025-03-06,C105,P027,3,190,570,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,28,No,300.0,March,Thursday
+S508,B254,2025-03-09,C112,P032,4,85,340,Card,,,,,29,Yes,,March,Sunday
+S509,B255,2025-03-12,C119,P004,5,60,300,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,30,No,-250.0,March,Wednesday
+S510,B255,2025-03-15,C126,P009,1,135,135,UPI,Bread 400g,Bakery,30.0,BakeHouse,39,Yes,105.0,March,Saturday
+S511,B256,2025-03-18,C133,P014,2,250,500,Card,Orange 1kg,Fruits,70.0,GreenFarm,34,No,360.0,March,Tuesday
+S512,B256,2025-03-21,C140,P019,3,65,195,Cash,Potato Chips,Snacks,18.0,SnackWorld,35,Yes,141.0,March,Friday
+S513,B257,2025-03-24,C147,P024,4,145,580,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,36,No,440.0,March,Monday
+S514,B257,2025-03-27,C154,P029,5,230,1150,Card,Dishwash Liquid,Household,55.0,HomeNeeds,34,Yes,875.0,March,Thursday
+S515,B258,2025-03-30,C161,P001,1,25,25,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,28,No,-225.0,March,Sunday
+S516,B258,2025-04-02,C004,P006,2,90,180,UPI,Milk 1L,Dairy,48.0,DailyDairy,33,No,84.0,April,Wednesday
+S517,B259,2025-04-05,C011,P011,3,180,540,Card,Chocolate Cake,Bakery,180.0,BakeHouse,38,No,0.0,April,Saturday
+S518,B259,2025-04-08,C018,P016,4,300,1200,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,39,Yes,1080.0,April,Tuesday
+S519,B260,2025-04-11,C025,P021,5,95,475,UPI,Instant Noodles,Snacks,12.0,SnackWorld,55,No,415.0,April,Friday
+S520,B260,2025-04-14,C032,P026,1,175,175,Card,Bath Soap,Personal Care,28.0,CarePlus,46,Yes,147.0,April,Monday
+S521,B261,2025-04-17,C039,P031,2,70,140,Cash,,,,,34,No,,April,Thursday
+S522,B261,2025-04-20,C046,P003,3,55,165,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,48,Yes,51.0,April,Sunday
+S523,B262,2025-04-23,C053,P008,4,120,480,Card,Butter 100g,Dairy,45.0,DailyDairy,26,Yes,300.0,April,Wednesday
+S524,B262,2025-04-26,C060,P013,5,220,1100,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,31,No,900.0,April,Saturday
+S525,B263,2025-04-29,C067,P018,1,45,45,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,42,Yes,10.0,April,Tuesday
+S526,B263,2025-05-02,C074,P023,2,125,250,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,26,No,110.0,May,Friday
+S527,B264,2025-05-05,C081,P028,3,210,630,Cash,Detergent 1kg,Household,75.0,HomeNeeds,25,Yes,405.0,May,Monday
+S528,B264,2025-05-08,C088,P033,4,115,460,UPI,,,,,36,Yes,,May,Thursday
+S529,B265,2025-05-11,C095,P005,5,75,375,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,24,No,-225.0,May,Sunday
+S530,B265,2025-05-14,C102,P010,1,150,150,Cash,Bun Pack,Bakery,22.0,BakeHouse,37,Yes,128.0,May,Wednesday
+S531,B266,2025-05-17,C109,P015,2,280,560,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,40,No,510.0,May,Saturday
+S532,B266,2025-05-20,C116,P020,3,80,240,Card,Biscuits Pack,Snacks,20.0,SnackWorld,41,Yes,180.0,May,Tuesday
+S533,B267,2025-05-23,C123,P025,4,160,640,Cash,Toothpaste,Personal Care,45.0,CarePlus,37,No,460.0,May,Friday
+S534,B267,2025-05-26,C130,P030,5,260,1300,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,25,Yes,900.0,May,Monday
+S535,B268,2025-05-29,C137,P002,1,40,40,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,32,No,5.0,May,Thursday
+S536,B268,2025-06-01,C144,P007,2,110,220,Cash,Curd 500g,Dairy,25.0,DailyDairy,33,Yes,170.0,June,Sunday
+S537,B269,2025-06-04,C151,P012,3,200,600,UPI,Apple 1kg,Fruits,140.0,GreenFarm,25,No,180.0,June,Wednesday
+S538,B269,2025-06-07,C158,P017,4,35,140,Card,Onion 1kg,Vegetables,28.0,GreenFarm,26,Yes,28.0,June,Saturday
+S539,B270,2025-06-10,C001,P022,5,105,525,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,25,Yes,200.0,June,Tuesday
+S540,B270,2025-06-13,C008,P027,1,190,190,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,27,Yes,100.0,June,Friday
+S541,B271,2025-06-16,C015,P032,2,85,170,Card,,,,,56,No,,June,Monday
+S542,B271,2025-06-19,C022,P004,3,60,180,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,48,Yes,-150.0,June,Thursday
+S543,B272,2025-06-22,C029,P009,4,135,540,UPI,Bread 400g,Bakery,30.0,BakeHouse,37,No,420.0,June,Sunday
+S544,B272,2025-06-25,C036,P014,5,250,1250,Card,Orange 1kg,Fruits,70.0,GreenFarm,39,Yes,900.0,June,Wednesday
+S545,B273,2025-06-28,C043,P019,1,65,65,Cash,Potato Chips,Snacks,18.0,SnackWorld,25,No,47.0,June,Saturday
+S546,B273,2025-07-01,C050,P024,2,145,290,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,32,Yes,220.0,July,Tuesday
+S547,B274,2025-07-04,C057,P029,3,230,690,Card,Dishwash Liquid,Household,55.0,HomeNeeds,37,Yes,525.0,July,Friday
+S548,B274,2025-07-07,C064,P001,4,25,100,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,39,No,-900.0,July,Monday
+S549,B275,2025-07-10,C071,P006,5,90,450,UPI,Milk 1L,Dairy,48.0,DailyDairy,38,Yes,210.0,July,Thursday
+S550,B275,2025-07-13,C078,P011,1,180,180,Card,Chocolate Cake,Bakery,180.0,BakeHouse,32,No,0.0,July,Sunday
+S551,B276,2025-07-16,C085,P016,2,300,600,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,22,Yes,540.0,July,Wednesday
+S552,B276,2025-07-19,C092,P021,3,95,285,UPI,Instant Noodles,Snacks,12.0,SnackWorld,27,Yes,249.0,July,Saturday
+S553,B277,2025-07-22,C099,P026,4,175,700,Card,Bath Soap,Personal Care,28.0,CarePlus,42,No,588.0,July,Tuesday
+S554,B277,2025-07-25,C106,P031,5,70,350,Cash,,,,,31,Yes,,July,Friday
+S555,B278,2025-07-28,C113,P003,1,55,55,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,38,No,17.0,July,Monday
+S556,B278,2025-07-31,C120,P008,2,120,240,Card,Butter 100g,Dairy,45.0,DailyDairy,24,Yes,150.0,July,Thursday
+S557,B279,2025-08-03,C127,P013,3,220,660,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,27,No,540.0,August,Sunday
+S558,B279,2025-08-06,C134,P018,4,45,180,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,23,Yes,40.0,August,Wednesday
+S559,B280,2025-08-09,C141,P023,5,125,625,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,30,No,275.0,August,Saturday
+S560,B280,2025-08-12,C148,P028,1,210,210,Cash,Detergent 1kg,Household,75.0,HomeNeeds,28,Yes,135.0,August,Tuesday
+S561,B281,2025-08-15,C155,P033,2,115,230,UPI,,,,,23,No,,August,Friday
+S562,B281,2025-08-18,C162,P005,3,75,225,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,39,Yes,-135.0,August,Monday
+S563,B282,2025-08-21,C005,P010,4,150,600,Cash,Bun Pack,Bakery,22.0,BakeHouse,29,Yes,512.0,August,Thursday
+S564,B282,2025-08-24,C012,P015,5,280,1400,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,24,Yes,1275.0,August,Sunday
+S565,B283,2025-08-27,C019,P020,1,80,80,Card,Biscuits Pack,Snacks,20.0,SnackWorld,43,No,60.0,August,Wednesday
+S566,B283,2025-08-30,C026,P025,2,160,320,Cash,Toothpaste,Personal Care,45.0,CarePlus,33,Yes,230.0,August,Saturday
+S567,B284,2025-09-02,C033,P030,3,260,780,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,31,No,540.0,September,Tuesday
+S568,B284,2025-09-05,C040,P002,4,40,160,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,42,Yes,20.0,September,Friday
+S569,B285,2025-09-08,C047,P007,5,110,550,Cash,Curd 500g,Dairy,25.0,DailyDairy,27,No,425.0,September,Monday
+S570,B285,2025-09-11,C054,P012,1,200,200,UPI,Apple 1kg,Fruits,140.0,GreenFarm,41,No,60.0,September,Thursday
+S571,B286,2025-09-14,C061,P017,2,35,70,Card,Onion 1kg,Vegetables,28.0,GreenFarm,27,Yes,14.0,September,Sunday
+S572,B286,2025-09-17,C068,P022,3,105,315,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,30,No,120.0,September,Wednesday
+S573,B287,2025-09-20,C075,P027,4,190,760,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,34,Yes,400.0,September,Saturday
+S574,B287,2025-09-23,C082,P032,5,85,425,Card,,,,,33,No,,September,Tuesday
+S575,B288,2025-09-26,C089,P004,1,60,60,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,31,No,-50.0,September,Friday
+S576,B288,2025-09-29,C096,P009,2,135,270,UPI,Bread 400g,Bakery,30.0,BakeHouse,30,Yes,210.0,September,Monday
+S577,B289,2025-10-02,C103,P014,3,250,750,Card,Orange 1kg,Fruits,70.0,GreenFarm,21,No,540.0,October,Thursday
+S578,B289,2025-10-05,C110,P019,4,65,260,Cash,Potato Chips,Snacks,18.0,SnackWorld,27,Yes,188.0,October,Sunday
+S579,B290,2025-10-08,C117,P024,5,145,725,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,26,No,550.0,October,Wednesday
+S580,B290,2025-10-11,C124,P029,1,230,230,Card,Dishwash Liquid,Household,55.0,HomeNeeds,22,Yes,175.0,October,Saturday
+S581,B291,2025-10-14,C131,P001,2,25,50,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,42,No,-450.0,October,Tuesday
+S582,B291,2025-10-17,C138,P006,3,90,270,UPI,Milk 1L,Dairy,48.0,DailyDairy,38,Yes,126.0,October,Friday
+S583,B292,2025-10-20,C145,P011,4,180,720,Card,Chocolate Cake,Bakery,180.0,BakeHouse,39,No,0.0,October,Monday
+S584,B292,2025-10-23,C152,P016,5,300,1500,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,37,Yes,1350.0,October,Thursday
+S585,B293,2025-10-26,C159,P021,1,95,95,UPI,Instant Noodles,Snacks,12.0,SnackWorld,35,No,83.0,October,Sunday
+S586,B293,2025-10-29,C002,P026,2,175,350,Card,Bath Soap,Personal Care,28.0,CarePlus,32,No,294.0,October,Wednesday
+S587,B294,2025-11-01,C009,P031,3,70,210,Cash,,,,,52,No,,November,Saturday
+S588,B294,2025-11-04,C016,P003,4,55,220,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,28,Yes,68.0,November,Tuesday
+S589,B295,2025-11-07,C023,P008,5,120,600,Card,Butter 100g,Dairy,45.0,DailyDairy,26,No,375.0,November,Friday
+S590,B295,2025-11-10,C030,P013,1,220,220,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,51,Yes,180.0,November,Monday
+S591,B296,2025-11-13,C037,P018,2,45,90,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,26,No,20.0,November,Thursday
+S592,B296,2025-11-16,C044,P023,3,125,375,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,40,Yes,165.0,November,Sunday
+S593,B297,2025-11-19,C051,P028,4,210,840,Cash,Detergent 1kg,Household,75.0,HomeNeeds,29,Yes,540.0,November,Wednesday
+S594,B297,2025-11-22,C058,P033,5,115,575,UPI,,,,,28,No,,November,Saturday
+S595,B298,2025-11-25,C065,P005,1,75,75,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,33,Yes,-45.0,November,Tuesday
+S596,B298,2025-11-28,C072,P010,2,150,300,Cash,Bun Pack,Bakery,22.0,BakeHouse,29,No,256.0,November,Friday
+S597,B299,2025-12-01,C079,P015,3,280,840,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,28,Yes,765.0,December,Monday
+S598,B299,2025-12-04,C086,P020,4,80,320,Card,Biscuits Pack,Snacks,20.0,SnackWorld,41,No,240.0,December,Thursday
+S599,B300,2025-12-07,C093,P025,5,160,800,Cash,Toothpaste,Personal Care,45.0,CarePlus,32,No,575.0,December,Sunday
+S600,B300,2025-12-10,C100,P030,1,260,260,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,33,Yes,180.0,December,Wednesday
+S601,B301,2025-12-13,C107,P002,2,40,80,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,36,No,10.0,December,Saturday
+S602,B301,2025-12-16,C114,P007,3,110,330,Cash,Curd 500g,Dairy,25.0,DailyDairy,25,Yes,255.0,December,Tuesday
+S603,B302,2025-12-19,C121,P012,4,200,800,UPI,Apple 1kg,Fruits,140.0,GreenFarm,43,No,240.0,December,Friday
+S604,B302,2025-12-22,C128,P017,5,35,175,Card,Onion 1kg,Vegetables,28.0,GreenFarm,31,Yes,35.0,December,Monday
+S605,B303,2025-12-25,C135,P022,1,105,105,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,40,No,40.0,December,Thursday
+S606,B303,2025-12-28,C142,P027,2,190,380,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,43,Yes,200.0,December,Sunday
+S607,B304,2025-12-31,C149,P032,3,85,255,Card,,,,,31,No,,December,Wednesday
+S608,B304,2025-01-03,C156,P004,4,60,240,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,41,Yes,-200.0,January,Friday
+S609,B305,2025-01-06,C163,P009,5,135,675,UPI,Bread 400g,Bakery,30.0,BakeHouse,33,No,525.0,January,Monday
+S610,B305,2025-01-09,C006,P014,1,250,250,Card,Orange 1kg,Fruits,70.0,GreenFarm,36,Yes,180.0,January,Thursday
+S611,B306,2025-01-12,C013,P019,2,65,130,Cash,Potato Chips,Snacks,18.0,SnackWorld,47,No,94.0,January,Sunday
+S612,B306,2025-01-15,C020,P024,3,145,435,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,30,Yes,330.0,January,Wednesday
+S613,B307,2025-01-18,C027,P029,4,230,920,Card,Dishwash Liquid,Household,55.0,HomeNeeds,29,No,700.0,January,Saturday
+S614,B307,2025-01-21,C034,P001,5,25,125,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,28,Yes,-1125.0,January,Tuesday
+S615,B308,2025-01-24,C041,P006,1,90,90,UPI,Milk 1L,Dairy,48.0,DailyDairy,30,No,42.0,January,Friday
+S616,B308,2025-01-27,C048,P011,2,180,360,Card,Chocolate Cake,Bakery,180.0,BakeHouse,35,Yes,0.0,January,Monday
+S617,B309,2025-01-30,C055,P016,3,300,900,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,32,Yes,810.0,January,Thursday
+S618,B309,2025-02-02,C062,P021,4,95,380,UPI,Instant Noodles,Snacks,12.0,SnackWorld,36,No,332.0,February,Sunday
+S619,B310,2025-02-05,C069,P026,5,175,875,Card,Bath Soap,Personal Care,28.0,CarePlus,35,Yes,735.0,February,Wednesday
+S620,B310,2025-02-08,C076,P031,1,70,70,Cash,,,,,21,No,,February,Saturday
+S621,B311,2025-02-11,C083,P003,2,55,110,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,28,Yes,34.0,February,Tuesday
+S622,B311,2025-02-14,C090,P008,3,120,360,Card,Butter 100g,Dairy,45.0,DailyDairy,25,Yes,225.0,February,Friday
+S623,B312,2025-02-17,C097,P013,4,220,880,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,35,No,720.0,February,Monday
+S624,B312,2025-02-20,C104,P018,5,45,225,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,44,Yes,50.0,February,Thursday
+S625,B313,2025-02-23,C111,P023,1,125,125,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,34,No,55.0,February,Sunday
+S626,B313,2025-02-26,C118,P028,2,210,420,Cash,Detergent 1kg,Household,75.0,HomeNeeds,35,Yes,270.0,February,Wednesday
+S627,B314,2025-03-01,C125,P033,3,115,345,UPI,,,,,33,No,,March,Saturday
+S628,B314,2025-03-04,C132,P005,4,75,300,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,29,Yes,-180.0,March,Tuesday
+S629,B315,2025-03-07,C139,P010,5,150,750,Cash,Bun Pack,Bakery,22.0,BakeHouse,24,No,640.0,March,Friday
+S630,B315,2025-03-10,C146,P015,1,280,280,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,21,Yes,255.0,March,Monday
+S631,B316,2025-03-13,C153,P020,2,80,160,Card,Biscuits Pack,Snacks,20.0,SnackWorld,29,No,120.0,March,Thursday
+S632,B316,2025-03-16,C160,P025,3,160,480,Cash,Toothpaste,Personal Care,45.0,CarePlus,32,Yes,345.0,March,Sunday
+S633,B317,2025-03-19,C003,P030,4,260,1040,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,41,Yes,720.0,March,Wednesday
+S634,B317,2025-03-22,C010,P002,5,40,200,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,31,Yes,25.0,March,Saturday
+S635,B318,2025-03-25,C017,P007,1,110,110,Cash,Curd 500g,Dairy,25.0,DailyDairy,33,No,85.0,March,Tuesday
+S636,B318,2025-03-28,C024,P012,2,200,400,UPI,Apple 1kg,Fruits,140.0,GreenFarm,42,Yes,120.0,March,Friday
+S637,B319,2025-03-31,C031,P017,3,35,105,Card,Onion 1kg,Vegetables,28.0,GreenFarm,23,No,21.0,March,Monday
+S638,B319,2025-04-03,C038,P022,4,105,420,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,49,Yes,160.0,April,Thursday
+S639,B320,2025-04-06,C045,P027,5,190,950,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,36,No,500.0,April,Sunday
+S640,B320,2025-04-09,C052,P032,1,85,85,Card,,,,,34,No,,April,Wednesday
+S641,B321,2025-04-12,C059,P004,2,60,120,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,45,Yes,-100.0,April,Saturday
+S642,B321,2025-04-15,C066,P009,3,135,405,UPI,Bread 400g,Bakery,30.0,BakeHouse,25,No,315.0,April,Tuesday
+S643,B322,2025-04-18,C073,P014,4,250,1000,Card,Orange 1kg,Fruits,70.0,GreenFarm,40,Yes,720.0,April,Friday
+S644,B322,2025-04-21,C080,P019,5,65,325,Cash,Potato Chips,Snacks,18.0,SnackWorld,43,No,235.0,April,Monday
+S645,B323,2025-04-24,C087,P024,1,145,145,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,29,Yes,110.0,April,Thursday
+S646,B323,2025-04-27,C094,P029,2,230,460,Card,Dishwash Liquid,Household,55.0,HomeNeeds,39,Yes,350.0,April,Sunday
+S647,B324,2025-04-30,C101,P001,3,25,75,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,29,No,-675.0,April,Wednesday
+S648,B324,2025-05-03,C108,P006,4,90,360,UPI,Milk 1L,Dairy,48.0,DailyDairy,23,Yes,168.0,May,Saturday
+S649,B325,2025-05-06,C115,P011,5,180,900,Card,Chocolate Cake,Bakery,180.0,BakeHouse,32,No,0.0,May,Tuesday
+S650,B325,2025-05-09,C122,P016,1,300,300,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,28,Yes,270.0,May,Friday
+S651,B326,2025-05-12,C129,P021,2,95,190,UPI,Instant Noodles,Snacks,12.0,SnackWorld,36,No,166.0,May,Monday
+S652,B326,2025-05-15,C136,P026,3,175,525,Card,Bath Soap,Personal Care,28.0,CarePlus,26,Yes,441.0,May,Thursday
+S653,B327,2025-05-18,C143,P031,4,70,280,Cash,,,,,27,No,,May,Sunday
+S654,B327,2025-05-21,C150,P003,5,55,275,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,44,Yes,85.0,May,Wednesday
+S655,B328,2025-05-24,C157,P008,1,120,120,Card,Butter 100g,Dairy,45.0,DailyDairy,30,No,75.0,May,Saturday
+S656,B328,2025-05-27,C164,P013,2,220,440,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,33,Yes,360.0,May,Tuesday
+S657,B329,2025-05-30,C007,P018,3,45,135,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,45,No,30.0,May,Friday
+S658,B329,2025-06-02,C014,P023,4,125,500,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,34,Yes,220.0,June,Monday
+S659,B330,2025-06-05,C021,P028,5,210,1050,Cash,Detergent 1kg,Household,75.0,HomeNeeds,35,No,675.0,June,Thursday
+S660,B330,2025-06-08,C028,P033,1,115,115,UPI,,,,,44,Yes,,June,Sunday
+S661,B331,2025-06-11,C035,P005,2,75,150,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,54,No,-90.0,June,Wednesday
+S662,B331,2025-06-14,C042,P010,3,150,450,Cash,Bun Pack,Bakery,22.0,BakeHouse,57,Yes,384.0,June,Saturday
+S663,B332,2025-06-17,C049,P015,4,280,1120,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,53,No,1020.0,June,Tuesday
+S664,B332,2025-06-20,C056,P020,5,80,400,Card,Biscuits Pack,Snacks,20.0,SnackWorld,24,No,300.0,June,Friday
+S665,B333,2025-06-23,C063,P025,1,160,160,Cash,Toothpaste,Personal Care,45.0,CarePlus,22,Yes,115.0,June,Monday
+S666,B333,2025-06-26,C070,P030,2,260,520,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,23,No,360.0,June,Thursday
+S667,B334,2025-06-29,C077,P002,3,40,120,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,37,Yes,15.0,June,Sunday
+S668,B334,2025-07-02,C084,P007,4,110,440,Cash,Curd 500g,Dairy,25.0,DailyDairy,34,No,340.0,July,Wednesday
+S669,B335,2025-07-05,C091,P012,5,200,1000,UPI,Apple 1kg,Fruits,140.0,GreenFarm,43,No,300.0,July,Saturday
+S670,B335,2025-07-08,C098,P017,1,35,35,Card,Onion 1kg,Vegetables,28.0,GreenFarm,26,Yes,7.0,July,Tuesday
+S671,B336,2025-07-11,C105,P022,2,105,210,Cash,Orange Juice 1L,Beverages,65.0,FreshDrinks,28,No,80.0,July,Friday
+S672,B336,2025-07-14,C112,P027,3,190,570,UPI,Shampoo 200ml,Personal Care,90.0,CarePlus,29,Yes,300.0,July,Monday
+S673,B337,2025-07-17,C119,P032,4,85,340,Card,,,,,30,No,,July,Thursday
+S674,B337,2025-07-20,C126,P004,5,60,300,Cash,Toor Dal 1kg,Groceries,110.0,DailyNeeds,39,Yes,-250.0,July,Sunday
+S675,B338,2025-07-23,C133,P009,1,135,135,UPI,Bread 400g,Bakery,30.0,BakeHouse,34,No,105.0,July,Wednesday
+S676,B338,2025-07-26,C140,P014,2,250,500,Card,Orange 1kg,Fruits,70.0,GreenFarm,35,Yes,360.0,July,Saturday
+S677,B339,2025-07-29,C147,P019,3,65,195,Cash,Potato Chips,Snacks,18.0,SnackWorld,36,No,141.0,July,Tuesday
+S678,B339,2025-08-01,C154,P024,4,145,580,UPI,Soft Drink 750ml,Beverages,35.0,FreshDrinks,34,Yes,440.0,August,Friday
+S679,B340,2025-08-04,C161,P029,5,230,1150,Card,Dishwash Liquid,Household,55.0,HomeNeeds,28,No,875.0,August,Monday
+S680,B340,2025-08-07,C004,P001,1,25,25,Cash,Rice 5kg,Groceries,250.0,FreshSupplies,33,No,-225.0,August,Thursday
+S681,B341,2025-08-10,C011,P006,2,90,180,UPI,Milk 1L,Dairy,48.0,DailyDairy,38,No,84.0,August,Sunday
+S682,B341,2025-08-13,C018,P011,3,180,540,Card,Chocolate Cake,Bakery,180.0,BakeHouse,39,Yes,0.0,August,Wednesday
+S683,B342,2025-08-16,C025,P016,4,300,1200,Cash,Tomato 1kg,Vegetables,30.0,GreenFarm,55,No,1080.0,August,Saturday
+S684,B342,2025-08-19,C032,P021,5,95,475,UPI,Instant Noodles,Snacks,12.0,SnackWorld,46,Yes,415.0,August,Tuesday
+S685,B343,2025-08-22,C039,P026,1,175,175,Card,Bath Soap,Personal Care,28.0,CarePlus,34,No,147.0,August,Friday
+S686,B343,2025-08-25,C046,P031,2,70,140,Cash,,,,,48,Yes,,August,Monday
+S687,B344,2025-08-28,C053,P003,3,55,165,UPI,Sugar 1kg,Groceries,38.0,FreshSupplies,26,Yes,51.0,August,Thursday
+S688,B344,2025-08-31,C060,P008,4,120,480,Card,Butter 100g,Dairy,45.0,DailyDairy,31,No,300.0,August,Sunday
+S689,B345,2025-09-03,C067,P013,5,220,1100,Cash,Banana 1 Dozen,Fruits,40.0,GreenFarm,42,Yes,900.0,September,Wednesday
+S690,B345,2025-09-06,C074,P018,1,45,45,UPI,Carrot 1kg,Vegetables,35.0,GreenFarm,26,No,10.0,September,Saturday
+S691,B346,2025-09-09,C081,P023,2,125,250,Card,Apple Juice 1L,Beverages,70.0,FreshDrinks,25,Yes,110.0,September,Tuesday
+S692,B346,2025-09-12,C088,P028,3,210,630,Cash,Detergent 1kg,Household,75.0,HomeNeeds,36,Yes,405.0,September,Friday
+S693,B347,2025-09-15,C095,P033,4,115,460,UPI,,,,,24,No,,September,Monday
+S694,B347,2025-09-18,C102,P005,5,75,375,Card,Cooking Oil 1L,Groceries,120.0,HealthyFoods,37,Yes,-225.0,September,Thursday
+S695,B348,2025-09-21,C109,P010,1,150,150,Cash,Bun Pack,Bakery,22.0,BakeHouse,40,No,128.0,September,Sunday
+S696,B348,2025-09-24,C116,P015,2,280,560,UPI,Potato 1kg,Vegetables,25.0,GreenFarm,41,Yes,510.0,September,Wednesday
+S697,B349,2025-09-27,C123,P020,3,80,240,Card,Biscuits Pack,Snacks,20.0,SnackWorld,37,No,180.0,September,Saturday
+S698,B349,2025-09-30,C130,P025,4,160,640,Cash,Toothpaste,Personal Care,45.0,CarePlus,25,Yes,460.0,September,Tuesday
+S699,B350,2025-10-03,C137,P030,5,260,1300,UPI,Floor Cleaner 1L,Household,80.0,HomeNeeds,32,No,900.0,October,Friday
+S700,B350,2025-10-06,C144,P002,1,40,40,Card,Wheat Flour 1kg,Groceries,35.0,DailyNeeds,33,Yes,5.0,October,Monday

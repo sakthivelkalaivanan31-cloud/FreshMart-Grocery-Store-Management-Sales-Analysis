@@ -1,0 +1,165 @@
+customer_id,name,phone,age,area,is_member
+C001,Arun,XXXXXX3210,25,Indiranagar,Yes
+C002,Meera,XXXXXX3211,32,Jayanagar,No
+C003,Rahul,XXXXXX3212,41,Whitefield,Yes
+C004,Priya,XXXXXX3213,33,HSR Layout,No
+C005,Kiran,XXXXXX3214,29,Malleshwaram,Yes
+C006,Anitha,XXXXXX3215,36,Indiranagar,Yes
+C007,Vijay,XXXXXX3216,45,Jayanagar,No
+C008,Divya,XXXXXX3217,27,Whitefield,Yes
+C009,Manoj,XXXXXX3218,52,HSR Layout,No
+C010,Sneha,XXXXXX3219,31,Malleshwaram,Yes
+C011,Ravi,XXXXXX3220,38,Indiranagar,No
+C012,Neha,XXXXXX3221,24,Jayanagar,Yes
+C013,Ajay,XXXXXX3222,47,Whitefield,No
+C014,Kavya,XXXXXX3223,34,HSR Layout,Yes
+C015,Sunil,XXXXXX3224,56,Malleshwaram,No
+C016,Rekha,XXXXXX3225,28,Indiranagar,Yes
+C017,Arjun,XXXXXX3226,33,Jayanagar,No
+C018,Pooja,XXXXXX3227,39,Whitefield,Yes
+C019,Deepak,XXXXXX3228,43,HSR Layout,No
+C020,Nisha,XXXXXX3229,30,Malleshwaram,Yes
+C021,Sanjay,XXXXXX3230,35,Indiranagar,No
+C022,Lakshmi,XXXXXX3231,48,Jayanagar,Yes
+C023,Varun,XXXXXX3232,26,Whitefield,No
+C024,Shalini,XXXXXX3233,42,HSR Layout,Yes
+C025,Mahesh,XXXXXX3234,55,Malleshwaram,No
+C026,Harish,XXXXXX3235,33,Indiranagar,Yes
+C027,Swathi,XXXXXX3236,29,Jayanagar,No
+C028,Naveen,XXXXXX3237,44,Whitefield,Yes
+C029,Anjali,XXXXXX3238,37,HSR Layout,No
+C030,Prakash,XXXXXX3239,51,Malleshwaram,Yes
+C031,Keerthi,XXXXXX3240,23,Indiranagar,No
+C032,Ramesh,XXXXXX3241,46,Jayanagar,Yes
+C033,Monica,XXXXXX3242,31,Whitefield,No
+C034,Suraj,XXXXXX3243,28,HSR Layout,Yes
+C035,Padma,XXXXXX3244,54,Malleshwaram,No
+C036,Abhishek,XXXXXX3245,39,Indiranagar,Yes
+C037,Janani,XXXXXX3246,26,Jayanagar,No
+C038,Shankar,XXXXXX3247,49,Whitefield,Yes
+C039,Reshma,XXXXXX3248,34,HSR Layout,No
+C040,Ganesh,XXXXXX3249,42,Malleshwaram,Yes
+C041,Chitra,XXXXXX3250,30,Indiranagar,No
+C042,Anand,XXXXXX3251,57,Jayanagar,Yes
+C043,Preethi,XXXXXX3252,25,Whitefield,No
+C044,Mohan,XXXXXX3253,40,HSR Layout,Yes
+C045,Saranya,XXXXXX3254,36,Malleshwaram,No
+C046,Dinesh,XXXXXX3255,48,Indiranagar,Yes
+C047,Vaishnavi,XXXXXX3256,27,Jayanagar,No
+C048,Karthik,XXXXXX3257,35,Whitefield,Yes
+C049,Uma,XXXXXX3258,53,HSR Layout,No
+C050,Suresh,XXXXXX3259,32,Malleshwaram,Yes
+C051,Aarav Menon,XXXXXX1051,29,Indiranagar,Yes
+C052,Diya Sharma,XXXXXX1052,34,Whitefield,No
+C053,Arjun Reddy,XXXXXX1053,26,Jayanagar,Yes
+C054,Ananya Nair,XXXXXX1054,41,BTM Layout,No
+C055,Rohan Rao,XXXXXX1055,32,HSR Layout,Yes
+C056,Meera Kumar,XXXXXX1056,24,Marathahalli,No
+C057,Kabir Iyer,XXXXXX1057,37,Electronic City,Yes
+C058,Ishita Gupta,XXXXXX1058,28,Koramangala,No
+C059,Aditya Shah,XXXXXX1059,45,Rajajinagar,Yes
+C060,Saanvi Das,XXXXXX1060,31,Banashankari,No
+C061,Vivaan Patel,XXXXXX1061,27,Indiranagar,Yes
+C062,Anika Thomas,XXXXXX1062,36,Whitefield,No
+C063,Reyansh Joshi,XXXXXX1063,22,Jayanagar,Yes
+C064,Myra Shetty,XXXXXX1064,39,BTM Layout,No
+C065,Krish Verma,XXXXXX1065,33,HSR Layout,Yes
+C066,Kiara Pillai,XXXXXX1066,25,Marathahalli,No
+C067,Ayaan Singh,XXXXXX1067,42,Electronic City,Yes
+C068,Tara Fernandes,XXXXXX1068,30,Koramangala,No
+C069,Neil Kapoor,XXXXXX1069,35,Rajajinagar,Yes
+C070,Avni Kulkarni,XXXXXX1070,23,Banashankari,No
+C071,Dev Mehta,XXXXXX1071,38,Indiranagar,Yes
+C072,Siya Bose,XXXXXX1072,29,Whitefield,No
+C073,Vihaan Bhat,XXXXXX1073,40,Jayanagar,Yes
+C074,Pari Sinha,XXXXXX1074,26,BTM Layout,No
+C075,Om Prakash,XXXXXX1075,34,HSR Layout,Yes
+C076,Riya Shetty,XXXXXX1076,21,Marathahalli,No
+C077,Arnav Roy,XXXXXX1077,37,Electronic City,Yes
+C078,Navya Jain,XXXXXX1078,32,Koramangala,No
+C079,Manav Rao,XXXXXX1079,28,Rajajinagar,Yes
+C080,Ahana Bose,XXXXXX1080,43,Banashankari,No
+C081,Samar Khan,XXXXXX1081,25,Indiranagar,Yes
+C082,Trisha Paul,XXXXXX1082,33,Whitefield,No
+C083,Aarav Sharma,XXXXXX1083,28,Indiranagar,Yes
+C084,Diya Reddy,XXXXXX1084,34,Whitefield,No
+C085,Arjun Nair,XXXXXX1085,22,Jayanagar,Yes
+C086,Ananya Rao,XXXXXX1086,41,BTM Layout,No
+C087,Rohan Kumar,XXXXXX1087,29,HSR Layout,Yes
+C088,Meera Iyer,XXXXXX1088,36,Marathahalli,Yes
+C089,Kabir Shah,XXXXXX1089,31,Electronic City,No
+C090,Ishita Menon,XXXXXX1090,25,Koramangala,Yes
+C091,Aditya Verma,XXXXXX1091,43,Rajajinagar,No
+C092,Saanvi Gupta,XXXXXX1092,27,Banashankari,Yes
+C093,Vivaan Joshi,XXXXXX1093,32,Indiranagar,No
+C094,Anika Das,XXXXXX1094,39,Whitefield,Yes
+C095,Reyansh Patel,XXXXXX1095,24,Jayanagar,No
+C096,Myra Thomas,XXXXXX1096,30,BTM Layout,Yes
+C097,Krish Malhotra,XXXXXX1097,35,HSR Layout,No
+C098,Kiara Fernandes,XXXXXX1098,26,Marathahalli,Yes
+C099,Ayaan Singh,XXXXXX1099,42,Electronic City,No
+C100,Tara Pillai,XXXXXX1100,33,Koramangala,Yes
+C101,Neil D'Souza,XXXXXX1101,29,Rajajinagar,No
+C102,Avni Kulkarni,XXXXXX1102,37,Banashankari,Yes
+C103,Dev Mehta,XXXXXX1103,21,Indiranagar,No
+C104,Siya Kapoor,XXXXXX1104,44,Whitefield,Yes
+C105,Vihaan Bhat,XXXXXX1105,28,Jayanagar,No
+C106,Pari Sinha,XXXXXX1106,31,BTM Layout,Yes
+C107,Om Prakash,XXXXXX1107,36,HSR Layout,No
+C108,Riya Shetty,XXXXXX1108,23,Marathahalli,Yes
+C109,Arnav Roy,XXXXXX1109,40,Electronic City,No
+C110,Navya Jain,XXXXXX1110,27,Koramangala,Yes
+C111,Manav Rao,XXXXXX1111,34,Rajajinagar,No
+C112,Ahana Bose,XXXXXX1112,29,Banashankari,Yes
+C113,Samar Khan,XXXXXX1113,38,Indiranagar,No
+C114,Trisha Paul,XXXXXX1114,25,Whitefield,Yes
+C115,Harsh Vyas,XXXXXX1115,32,Jayanagar,No
+C116,Anvi Mishra,XXXXXX1116,41,BTM Layout,Yes
+C117,Shivansh Reddy,XXXXXX1117,26,HSR Layout,No
+C118,Diya Nambiar,XXXXXX1118,35,Marathahalli,Yes
+C119,Pranav Ghosh,XXXXXX1119,30,Electronic City,No
+C120,Ira Sen,XXXXXX1120,24,Koramangala,Yes
+C121,Rudra Jain,XXXXXX1121,43,Rajajinagar,No
+C122,Shreya Rao,XXXXXX1122,28,Banashankari,Yes
+C123,Atharv Desai,XXXXXX1123,37,Indiranagar,No
+C124,Amara George,XXXXXX1124,22,Whitefield,Yes
+C125,Yash Agarwal,XXXXXX1125,33,Jayanagar,No
+C126,Nitya Krishnan,XXXXXX1126,39,BTM Layout,Yes
+C127,Rehan Ali,XXXXXX1127,27,HSR Layout,No
+C128,Anushka Roy,XXXXXX1128,31,Marathahalli,Yes
+C129,Parth Sethi,XXXXXX1129,36,Electronic City,No
+C130,Samaira Dutta,XXXXXX1130,25,Koramangala,Yes
+C131,Aarush Menon,XXXXXX1131,42,Rajajinagar,No
+C132,Prisha Nair,XXXXXX1132,29,Banashankari,Yes
+C133,Advait Kulkarni,XXXXXX1133,34,Indiranagar,No
+C134,Mahi Sharma,XXXXXX1134,23,Whitefield,Yes
+C135,Krishna Iyer,XXXXXX1135,40,Jayanagar,No
+C136,Inaaya Shah,XXXXXX1136,26,BTM Layout,Yes
+C137,Dhruv Patel,XXXXXX1137,32,HSR Layout,No
+C138,Anvi Thomas,XXXXXX1138,38,Marathahalli,Yes
+C139,Veer Kapoor,XXXXXX1139,24,Electronic City,No
+C140,Saisha Das,XXXXXX1140,35,Koramangala,Yes
+C141,Armaan Verma,XXXXXX1141,30,Rajajinagar,No
+C142,Navika Pillai,XXXXXX1142,43,Banashankari,Yes
+C143,Jay Malhotra,XXXXXX1143,27,Indiranagar,No
+C144,Anaya Fernandes,XXXXXX1144,33,Whitefield,Yes
+C145,Rishabh Gupta,XXXXXX1145,39,Jayanagar,No
+C146,Kiara Bhat,XXXXXX1146,21,BTM Layout,Yes
+C147,Atharv Joshi,XXXXXX1147,36,HSR Layout,No
+C148,Sara D'Souza,XXXXXX1148,28,Marathahalli,Yes
+C149,Reyansh Kumar,XXXXXX1149,31,Electronic City,No
+C150,Myra Reddy,XXXXXX1150,44,Koramangala,Yes
+C151,Neil Mehta,XXXXXX1151,25,Rajajinagar,No
+C152,Avni Sinha,XXXXXX1152,37,Banashankari,Yes
+C153,Kabir Nair,XXXXXX1153,29,Indiranagar,No
+C154,Meera Shah,XXXXXX1154,34,Whitefield,Yes
+C155,Ayaan Rao,XXXXXX1155,23,Jayanagar,No
+C156,Tara Menon,XXXXXX1156,41,BTM Layout,Yes
+C157,Vivaan Das,XXXXXX1157,30,HSR Layout,No
+C158,Ishita Patel,XXXXXX1158,26,Marathahalli,Yes
+C159,Aditya Shetty,XXXXXX1159,35,Electronic City,No
+C160,Saanvi Kapoor,XXXXXX1160,32,Koramangala,Yes
+C161,Rohan Iyer,XXXXXX1161,28,Rajajinagar,No
+C162,Ananya Gupta,XXXXXX1162,39,Banashankari,Yes
+C163,Dev Shah,XXXXXX1163,33,Indiranagar,No
+C164,Diya Thomas,XXXXXX1164,33,Whitefield,Yes
